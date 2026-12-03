@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gjennomgang av prøven i kapittel 9–14</title>
+<style>
+:root{--mid:#10283F;--hav:#17566D;--turk:#57979E;--dis:#7798B4;--oransje:#C65F37;--rav:#F3A348;--gull:#FFDA88;--sjoskum:#F5EAD0;--gronn:#3E8A5E;--lyng:#7A4E8C;--korall:#C0455C;--lys:#eef3f6;--ok:#2e7d4f;--feil:#b3402a}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Source Sans 3","Segoe UI",system-ui,-apple-system,Arial,sans-serif;color:var(--mid);background:#fff;line-height:1.55;font-size:17px}
+header{background:var(--hav);color:#fff;padding:28px 20px 22px}
+header .in,main,.nav .in{max-width:980px;margin:0 auto}
+header p.eyebrow{margin:0 0 4px;font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;color:var(--gull)}
+header h1{margin:0 0 8px;font-size:1.9rem;line-height:1.2}
+header p.lead{margin:0;max-width:760px;color:#e8f0f3}
+.nav{background:var(--mid);position:sticky;top:0;z-index:20;padding:8px 20px}
+.nav a{display:inline-block;color:#fff;text-decoration:none;font-size:.88rem;padding:4px 10px;border-radius:14px;margin:2px 2px;border:1px solid rgba(255,255,255,.35)}
+.nav a:hover,.nav a:focus{background:var(--rav);color:var(--mid);outline:none}
+main{padding:20px}
+section.mod{border:1px solid #d3dde3;border-radius:12px;margin:26px 0;overflow:hidden;background:#fff}
+section.mod>h2{margin:0;padding:12px 18px;font-size:1.25rem;color:#fff}
+section.mod .body{padding:14px 18px 18px}
+.stat{background:var(--lys);border-left:5px solid var(--rav);padding:9px 14px;margin:0 0 14px;font-size:.95rem}
+h3{margin:18px 0 6px;font-size:1.05rem;color:var(--hav)}
+button{font:inherit;cursor:pointer;border:1.5px solid var(--hav);background:#fff;color:var(--hav);border-radius:8px;padding:6px 12px;margin:3px 4px 3px 0}
+button:hover{background:var(--lys)}
+button.on{background:var(--hav);color:#fff}
+button:focus-visible,select:focus-visible,input:focus-visible,svg:focus-visible,textarea:focus-visible{outline:3px solid var(--rav);outline-offset:2px}
+.fb{margin:8px 0 0;padding:9px 12px;border-radius:8px;background:var(--lys);display:none}
+.fb.show{display:block}
+.fb.ok{border-left:5px solid var(--ok)}
+.fb.no{border-left:5px solid var(--feil)}
+.fb.info{border-left:5px solid var(--turk)}
+.row{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start}
+.row>.col{flex:1 1 340px;min-width:0}
+svg{max-width:100%;height:auto;display:block}
+#vind{touch-action:none}
+.small{font-size:.9rem;color:#445a6b}
+.q{margin:10px 0 4px;font-weight:600}
+.opt{display:block;width:100%;text-align:left;margin:5px 0;padding:8px 12px}
+.opt.ok{background:#e3f2e9;border-color:var(--ok);color:#1c4d2f}
+.opt.no{background:#fbe6e1;border-color:var(--feil);color:#7a2616}
+table.t{border-collapse:collapse;width:100%;font-size:.93rem}
+table.t th{background:var(--mid);color:#fff;text-align:left;padding:6px 8px}
+table.t td{padding:6px 8px;border-bottom:1px solid #d8d8d8}
+table.t tr:nth-child(even) td{background:#f8f8f6}
+select,input[type=text],input[type=number],textarea{font:inherit;padding:5px 8px;border:1.5px solid var(--dis);border-radius:6px;max-width:100%}
+input[type=range]{width:100%}
+.chip{display:inline-block;padding:2px 9px;border-radius:12px;background:var(--lys);border:1px solid var(--dis);font-size:.85rem;margin:1px}
+.stegkort{display:block;width:100%;text-align:left;margin:5px 0;padding:8px 12px;border-radius:8px}
+.stegkort.done{background:#e3f2e9;border-color:var(--ok);color:#1c4d2f}
+.stegkort.wrong{background:#fbe6e1;border-color:var(--feil)}
+.momkort{display:block;margin:4px 0;padding:6px 10px;border:1.5px solid #cdd9df;border-radius:8px;cursor:pointer}
+.momkort input{margin-right:8px}
+.momkort.rett{background:#e3f2e9;border-color:var(--ok)}
+.momkort.mangler{background:#fff2d9;border-color:var(--rav)}
+.momkort.feil{background:#fbe6e1;border-color:var(--feil)}
+blockquote.sv{margin:6px 0 10px;padding:10px 14px;background:var(--sjoskum);border-left:5px solid var(--oransje);border-radius:0 8px 8px 0;font-style:normal}
+footer{max-width:980px;margin:30px auto 40px;padding:0 20px;font-size:.88rem;color:#445a6b}
+.sr{position:absolute;left:-9999px}
+@media(max-width:560px){body{font-size:16px}header h1{font-size:1.5rem}section.mod .body{padding:12px}}
+</style>
+</head>
+<body>
+<header><div class="in">
+<p class="eyebrow">Geofag 2, Jordens puls, kapittel 9–14</p>
+<h1>Gjennomgang av prøven</h1>
+<p class="lead">Her tar vi for oss det klassen trenger å øve mer på. Hver del starter med hva prøven viste, og så prøver du selv. Bruk gjerne siden sammen, for eksempel ved at klassen først stemmer eller gjetter før svaret vises.</p>
+</div></header>
+
+<div class="nav"><div class="in" role="navigation" aria-label="Deler av gjennomgangen">
+<a href="#m0">Oversikt</a><a href="#m1">1 Vind rundt høytrykk</a><a href="#m2">2 Tråg og lavtrykk</a><a href="#m3">3 Fronter og kart</a><a href="#m4">4 Lo og le</a><a href="#m5">5 Inversjon</a><a href="#m6">6 Les av grafer</a><a href="#m7">7 Bygg svaret</a>
+</div></div>
+
+<main>
+
+<section class="mod" id="m0">
+<h2 style="background:var(--mid)">Oversikt over hva prøven viste</h2>
+<div class="body">
+<p>Tallene gjelder hele klassen (sju besvarelser) og viser andelen som fikk full score. Åpne oppgaver viser gjennomsnittet.</p>
+<table class="t">
+<tr><th>Tema</th><th>Prøveoppgaver</th><th>Resultat</th><th>Del</th></tr>
+<tr><td>Vind rundt høytrykk og lavtrykk</td><td>20 og 23</td><td>43 % full score på 20. Snitt 1,9 av 4 på 23, ingen full score.</td><td><a href="#m1">1</a></td></tr>
+<tr><td>Tråg og lavtrykk</td><td>5</td><td>57 % full score</td><td><a href="#m2">2</a></td></tr>
+<tr><td>Fronter, analysekart, satellittbilde og skyer</td><td>3, 7, 21 og 22</td><td>43 %, 71 %, 43 % og 14 % full score</td><td><a href="#m3">3</a></td></tr>
+<tr><td>Adiabater, lo og le</td><td>11</td><td>Snitt 2,0 av 3, 29 % full score</td><td><a href="#m4">4</a></td></tr>
+<tr><td>Inversjon og blanding i lufta</td><td>15</td><td>Snitt 2,0 av 3, 14 % full score</td><td><a href="#m5">5</a></td></tr>
+<tr><td>Å lese av og regne ut fra grafer</td><td>25 og 27</td><td>57 % full score på begge</td><td><a href="#m6">6</a></td></tr>
+<tr><td>Hvordan et godt svar bygges opp</td><td>11, 15, 19 og 23</td><td>Snitt 2,0 av 3, 2,0 av 3, 2,4 av 4 og 1,9 av 4</td><td><a href="#m7">7</a></td></tr>
+</table>
+<p class="small">Det klassen klarte best, var corioliskraften, miljøgradienten og den polare jetstrømmen (oppgave 1, 2 og 4, alle med full score), og lesing av figurene i tema F (oppgave 28 og 29).</p>
+</div></section>
+
+<!-- ============ 1 VIND ============ -->
+<section class="mod" id="m1">
+<h2 style="background:var(--hav)">1 Vind rundt høytrykk og lavtrykk</h2>
+<div class="body">
+<div class="stat">På prøven svarte 43 % riktig på hvilken vei lufta går rundt høytrykket i Bergen (oppgave 20). I varselet (oppgave 23) trodde flere at vinden går rett fra høytrykk til lavtrykk, eller at den går mot klokka rundt høytrykket.</div>
+<div class="row">
+<div class="col">
+<div id="v-knapper">
+<button id="v-H" class="on">Høytrykk</button><button id="v-L">Lavtrykk</button>
+</div>
+<div>
+<button id="v-tett">Tette isobarer</button><button id="v-glis" class="on">Glisne isobarer</button>
+</div>
+<div>
+<button id="v-s1" class="on">1 Trykkgradientkraft</button><button id="v-s2">2 Og corioliskraft</button><button id="v-s3">3 Vinden</button>
+</div>
+<svg id="vind" viewBox="0 0 440 440" role="img" aria-label="Isobarer rundt et høytrykk eller lavtrykk med piler som viser kreftene og vinden. Du kan dra en markør rundt systemet."></svg>
+<p class="small">Dra den røde markøren rundt i kartet. Bergen ligger sør og vest for høytrykkets sentrum under høytrykket i oppgave 20.</p>
+</div>
+<div class="col">
+<h3>Det du ser</h3>
+<div id="v-tekst" class="fb info show"></div>
+<div id="v-les" class="fb show" style="background:#fff5e0;border-left:5px solid var(--rav)"></div>
+<h3>Hvorfor kommer ikke lavtrykket inn til Bergen?</h3>
+<p class="q">Velg den forklaringen som stemmer best.</p>
+<div id="v-mc"></div>
+<div id="v-mcfb" class="fb"></div>
+</div>
+</div>
+</div></section>
+
+<!-- ============ 2 TRÅG ============ -->
+<section class="mod" id="m2">
+<h2 style="background:var(--turk);color:var(--mid)">2 Tråg og lavtrykk</h2>
+<div class="body">
+<div class="stat">På prøven valgte 57 % riktig sted for at et lavtrykk utvikler seg ved bakken (oppgave 5). Mange tror at lavtrykket ligger rett under tråget i høyden.</div>
+<p>Figuren viser jetstrømmen i høyden sett ovenfra. Lufta strømmer fra vest mot øst. Under linjen står fire steder ved bakken. <b>Klikk på stedet der et lavtrykk er mest sannsynlig å utvikle seg.</b></p>
+<svg id="trag" viewBox="0 0 720 330" role="img" aria-label="Jetstrømmen i høyden med et tråg og en rygg. Fire steder A til D ved bakken kan velges."></svg>
+<div id="trag-fb" class="fb"></div>
+<div class="small" style="margin-top:8px">Hint. Tenk på hvor lufta spres utover i høyden og hvor den hoper seg opp.</div>
+</div></section>
+
+<!-- ============ 3 FRONTER ============ -->
+<section class="mod" id="m3">
+<h2 style="background:var(--gronn)">3 Fronter, kart og satellittbilder</h2>
+<div class="body">
+<div class="stat">Oppgave 7 (analysekart) 71 %, oppgave 21 (fronter på kartet) 43 % hadde alt riktig, oppgave 22 (sammenligne satellittbilde og analysekart) 14 % og oppgave 3 (skyer og værsituasjoner) 43 %.</div>
+
+<h3>A Hvilken front er dette?</h3>
+<div class="row"><div class="col"><svg id="fr-svg" viewBox="0 0 300 90" role="img" aria-label="Frontsymbol"></svg></div>
+<div class="col"><div id="fr-opts"></div></div></div>
+<div id="fr-fb" class="fb"></div>
+
+<h3>B Analyse, prognose eller satellittbilde?</h3>
+<p class="small">Hva passer til hver påstand?</p>
+<div id="ap"></div>
+<div id="ap-fb" class="fb"></div>
+
+<h3>C Skyer og værsituasjoner</h3>
+<p class="small">Koble hver skytype til situasjonen som passer best.</p>
+<div id="sk"></div>
+<button id="sk-sjekk">Sjekk</button>
+<div id="sk-fb" class="fb"></div>
+
+<h3>D Satellittbilde og analysekart sammen</h3>
+<p class="small">Et infrarødt satellittbilde viser hvor kald toppen av skyene eller bakken er. Hvilke påstander stemmer? Flere kan være riktige.</p>
+<div id="sat"></div>
+<button id="sat-sjekk">Sjekk</button>
+<div id="sat-fb" class="fb"></div>
+</div></section>
+
+<!-- ============ 4 LO OG LE ============ -->
+<section class="mod" id="m4">
+<h2 style="background:var(--rav);color:var(--mid)">4 Adiabater, lo og le</h2>
+<div class="body">
+<div class="stat">I oppgave 11 var snittet 2,0 av 3, og 29 % fikk full score. Det vanligste var feil enheter (per 1000 m i stedet for per 100 m), manglende latent varme og manglende henvisning til figuren.</div>
+<div class="row">
+<div class="col">
+<svg id="fjell" viewBox="0 0 460 300" role="img" aria-label="Fjell med luft som stiger på losiden og synker på lesiden. Temperaturer vises på fire steder."></svg>
+</div>
+<div class="col">
+<label for="f-t0">Temperatur ved havet på losiden: <b id="f-t0v"></b> °C</label>
+<input type="range" id="f-t0" min="-5" max="20" step="1" value="8">
+<label for="f-zb">Skybase: <b id="f-zbv"></b> m</label>
+<input type="range" id="f-zb" min="100" max="2000" step="100" value="600">
+<label for="f-zt">Høyde på fjellet: <b id="f-ztv"></b> m</label>
+<input type="range" id="f-zt" min="200" max="2500" step="100" value="1500">
+<div id="f-ut" class="fb info show"></div>
+</div>
+</div>
+<h3>Hvilke påstander er riktige?</h3>
+<p class="small">Marker de riktige. Du skal korrigere de uriktige i hodet eller sammen med sidemannen.</p>
+<div id="adi"></div>
+<button id="adi-sjekk">Sjekk</button>
+<div id="adi-fb" class="fb"></div>
+</div></section>
+
+<!-- ============ 5 INVERSJON ============ -->
+<section class="mod" id="m5">
+<h2 style="background:var(--lyng)">5 Inversjon og blanding i lufta</h2>
+<div class="body">
+<div class="stat">I oppgave 15 var snittet 2,0 av 3, og 14 % fikk full score. De fleste hadde inversjon og stabil luft, men få brukte tall fra figuren, og få forklarte hvordan bakken og lufta nær bakken ble avkjølt og varmet.</div>
+<p>Dataene er målingene fra figur B 17. februar 2025. Blindern ligger 94 m over havet og Tryvannshøgda 528 m, altså 434 m høyere. Dra i glidebryteren og se hva som skjer i løpet av døgnet.</p>
+<div class="row">
+<div class="col">
+<label for="i-t">Klokken (UTC): <b id="i-tv"></b></label>
+<input type="range" id="i-t" min="0" max="24" step="1" value="4">
+<svg id="prof" viewBox="0 0 380 362" role="img" aria-label="Temperaturprofil mellom Blindern og Tryvannshøgda"></svg>
+</div>
+<div class="col">
+<svg id="serie" viewBox="0 0 380 220" role="img" aria-label="Temperaturen på Blindern og Tryvannshøgda i løpet av døgnet"></svg>
+<div id="i-ut" class="fb info show"></div>
+</div>
+</div>
+<h3>Hvordan ble inversjonen til? Klikk i riktig rekkefølge.</h3>
+<div id="inv-steg"></div>
+<div id="inv-fb" class="fb"></div>
+</div></section>
+
+<!-- ============ 6 GRAFER ============ -->
+<section class="mod" id="m6">
+<h2 style="background:var(--korall)">6 Les av og regn ut fra grafer</h2>
+<div class="body">
+<div class="stat">Oppgave 25 og 27 ga full score for 57 % av klassen. Typiske feil var å svare med verdien på slutten, eller med summen for hele perioden, i stedet for økningen.</div>
+<p><b>Slik gjør du det.</b> Les av verdien ved starten. Les av verdien ved slutten. Trekk start fra slutt. Fører du pekeren eller fingeren over grafen, ser du tid og verdi.</p>
+<div>
+<button id="g-pors" class="on">Nedbør i Porsgrunn (ekte målinger)</button><button id="g-yasi">Vind i syklonen Yasi (ekte data)</button>
+</div>
+<svg id="graf" viewBox="0 0 640 320" role="img" aria-label="Graf du kan lese av ved å føre pekeren over"></svg>
+<div id="g-les" class="small" style="min-height:1.6em"></div>
+<p class="q" id="g-spm"></p>
+<label>Svar i hele tall: <input type="number" id="g-sv" style="width:90px"></label> <span id="g-enh"></span>
+<button id="g-sjekk">Sjekk svaret</button><button id="g-ny">Nytt tidsrom</button>
+<div id="g-fb" class="fb"></div>
+</div></section>
+
+<!-- ============ 7 SVARBYGGER ============ -->
+<section class="mod" id="m7">
+<h2 style="background:var(--oransje)">7 Bygg et godt svar</h2>
+<div class="body">
+<div class="stat">I de fire åpne oppgavene fikk ingen full score i oppgave 19 og 23, og få i oppgave 11 og 15. Det som oftest manglet, var tall og avlesninger fra figuren, latent varme og forklaringen på <i>hvordan</i> noe skjer.</div>
+<p>Under står et typisk svar som ikke er ferdig. Marker de momentene du mener svaret allerede har. Så ser du hva som mangler.</p>
+<div id="sb-tabs"></div>
+<h3 id="sb-tittel"></h3>
+<p class="small" id="sb-oppg"></p>
+<blockquote class="sv" id="sb-svar"></blockquote>
+<div id="sb-mom"></div>
+<button id="sb-sjekk">Sjekk</button>
+<div id="sb-fb" class="fb"></div>
+<div id="sb-forslag" class="fb info"></div>
+</div></section>
+
+</main>
+<footer>
+<p>Data. Temperaturer fra Blindern og Tryvannshøgda, nedbør fra Porsgrunn – Ås: observasjoner fra Meteorologisk institutt, CC BY 4.0. Banedata for Yasi: IBTrACS (NOAA NCEI). Resten er skjematiske figurer og tenkte eksempler.<br>
+Illustrasjon av Elisabeth Engum (KI), 2026, CC BY-SA 4.0. Laget av Elisabeth Engum med kodestøtte fra KI-assistenten Claude (Anthropic), 2026.</p>
+</footer>
+
+<script>
+const D={"oslo": [[0, -7.6, -6.0], [1, -9.1, -6.1], [2, -8.9, -6.5], [3, -8.8, -6.0], [4, -9.1, -5.5], [5, -8.6, -5.5], [6, -7.9, -5.8], [7, -7.4, -5.9], [8, -6.9, -5.4], [9, -4.9, -4.4], [10, -1.5, -3.6], [11, -1.3, -3.0], [12, 0.0, -1.3], [13, 2.5, -0.4], [14, 3.0, -0.2], [15, 3.0, -1.4], [16, 2.0, -2.9], [17, -0.9, -2.6], [18, -1.4, -2.8], [19, -1.5, -3.3], [20, -2.5, -3.4], [21, -3.9, -3.6], [22, -3.9, -3.8], [23, -4.6, -3.9], [24, -5.0, -3.5]], "pors": [[0.0, 2.1], [1.0, 2.4], [2.0, 2.4], [3.0, 2.4], [4.0, 3.8], [5.0, 7.5], [6.0, 9.7], [7.0, 10.4], [8.0, 10.7], [9.0, 10.8], [10.0, 11.3], [11.0, 13.6], [12.0, 13.6], [13.0, 13.7], [14.0, 13.7], [15.0, 15.9], [16.0, 20.3], [17.0, 26.0], [18.0, 31.7], [19.0, 35.3], [20.0, 41.9], [21.0, 43.1], [22.0, 43.4], [23.0, 43.4], [24.0, 43.4], [25.0, 44.0], [26.0, 44.2], [27.0, 46.4], [28.0, 47.5], [29.0, 48.0], [30.0, 48.0], [31.0, 48.2], [32.0, 48.8], [33.0, 48.9], [34.0, 48.9], [35.0, 48.9], [36.0, 48.9], [37.0, 48.9], [38.0, 48.9], [39.0, 48.9], [40.0, 48.9], [41.0, 48.9], [42.0, 48.9], [43.0, 48.9], [44.0, 48.9], [45.0, 49.0], [46.0, 49.0], [47.0, 49.0], [48.0, 49.0]], "yasi": [[0.0, 20.6], [6.0, 23.1], [12.0, 25.7], [18.0, 30.9], [24.0, 33.4], [30.0, 38.6], [36.0, 46.3], [42.0, 46.3], [48.0, 48.9], [54.0, 51.4], [60.0, 61.7], [66.0, 64.3], [72.0, 66.9], [78.0, 69.4], [84.0, 69.4], [90.0, 56.6], [96.0, 41.2], [102.0, 25.7], [108.0, 20.6]]};
+const $=id=>document.getElementById(id);
+const NS="http://www.w3.org/2000/svg";
+function el(tag,attrs,parent,text){const e=document.createElementNS(NS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);if(text!==undefined)e.textContent=text;if(parent)parent.appendChild(e);return e;}
+function show(id,html,cls){const f=$(id);f.className="fb show "+(cls||"info");f.innerHTML=html;}
+function komma(x,d){return (Math.round(x*Math.pow(10,d||1))/Math.pow(10,d||1)).toString().replace(".",",").replace("-","−");}
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+function arrow(svg,x1,y1,x2,y2,col,w){
+  const dx=x2-x1,dy=y2-y1,L=Math.hypot(dx,dy);if(L<1)return;const ux=dx/L,uy=dy/L,h=Math.min(10,L*.5);
+  el("line",{x1,y1,x2:x2-ux*h*.6,y2:y2-uy*h*.6,stroke:col,"stroke-width":w||3,"stroke-linecap":"round"},svg);
+  el("polygon",{points:`${x2},${y2} ${x2-ux*h+uy*h*.55},${y2-uy*h-ux*h*.55} ${x2-ux*h-uy*h*.55},${y2-uy*h+ux*h*.55}`,fill:col},svg);
+}
+
+/* ===== 1 VIND ===== */
+(function(){
+  const S=$("vind"),C=220;let typ="H",tett=false,steg=1,mx=150,my=300;
+  const komp=["nord","nordøst","øst","sørøst","sør","sørvest","vest","nordvest"];
+  function fra(dx,dy){ // retning vinden blåser fra, gitt bevegelsesvektor (dx øst, dy nord)
+    const ang=(Math.atan2(dx,dy)*180/Math.PI+360)%360; const fraAng=(ang+180)%360;
+    return komp[Math.round(fraAng/45)%8];}
+  function mot(dx,dy){const ang=(Math.atan2(dx,dy)*180/Math.PI+360)%360;return komp[Math.round(ang/45)%8];}
+  function tang(px,py){ // px,py: skjermkoordinater relativt til sentrum (y ned). Returner (øst,nord)-bevegelse
+    const dx=px,dy=-py; if(typ==="H")return [dy,-dx]; return [-dy,dx];}
+  function tegn(){
+    S.innerHTML="";
+    const R=tett?[45,65,85,105,125,145,165,185,205]:[45,95,145,195];
+    R.forEach((r,i)=>{el("circle",{cx:C,cy:C,r,fill:"none",stroke:"#7798B4","stroke-width":2},S);
+      const p=(typ==="H"?1036-i*(tett?5:10):992+i*(tett?5:10));
+      el("text",{x:C+r*0.707+3,y:C-r*0.707-3,"font-size":11,fill:"#17566D"},S,p+" hPa");});
+    el("text",{x:C,y:C+9,"text-anchor":"middle","font-size":30,"font-weight":"700",fill:typ==="H"?"#C65F37":"#17566D"},S,typ==="H"?"H":"L");
+    const rr=tett?95:120;
+    for(let k=0;k<8;k++){
+      const a=k*Math.PI/4,px=rr*Math.cos(a),py=-rr*Math.sin(a),X=C+px,Y=C+py,u=[px/rr,py/rr];
+      const gx=typ==="H"?u[0]:-u[0],gy=typ==="H"?u[1]:-u[1]; // trykkgradient (skjerm)
+      if(steg<=2)arrow(S,X,Y,X+gx*34,Y+gy*34,"#C65F37",3.5);
+      if(steg===2){const cx=-gx,cy=-gy;arrow(S,X,Y,X+cx*30,Y+cy*30,"#3E8A5E",3.5);}
+      if(steg===3){const t=tang(px,py),L=Math.hypot(t[0],t[1]);arrow(S,X-t[0]/L*17,Y+t[1]/L*17,X+t[0]/L*30,Y-t[1]/L*30,"#10283F",4);}
+    }
+    // Bergen-markør
+    const t=tang(mx-C,my-C),L=Math.hypot(t[0],t[1])||1;
+    arrow(S,mx,my,mx+t[0]/L*52,my-t[1]/L*52,"#10283F",5);
+    const m=el("circle",{cx:mx,cy:my,r:12,fill:"#C0455C",stroke:"#fff","stroke-width":2.5,cursor:"grab",tabindex:0,role:"slider","aria-label":"Markør du kan flytte med piltastene","data-m":"1"},S);
+    el("text",{x:mx,y:my-16,"text-anchor":"middle","font-size":12,"font-weight":"700",fill:"#C0455C"},S,"Bergen");
+    m.addEventListener("keydown",e=>{const st=12;if(e.key==="ArrowLeft")mx-=st;else if(e.key==="ArrowRight")mx+=st;else if(e.key==="ArrowUp")my-=st;else if(e.key==="ArrowDown")my+=st;else return;e.preventDefault();tegn();les();$("vind").querySelector("circle[tabindex]").focus();});
+  }
+  let drag=false;
+  function flytt(e){const r=S.getBoundingClientRect();const x=(e.clientX-r.left)*440/r.width,y=(e.clientY-r.top)*440/r.height;
+    const dx=x-C,dy=y-C,d=Math.hypot(dx,dy);const k=Math.min(Math.max(d,30),210)/(d||1);mx=C+dx*k;my=C+dy*k;tegn();les();}
+  S.addEventListener("pointerdown",e=>{if(e.target.getAttribute&&e.target.getAttribute("data-m")){drag=true;S.setPointerCapture(e.pointerId);e.preventDefault();}});
+  S.addEventListener("pointermove",e=>{if(drag)flytt(e);});
+  S.addEventListener("pointerup",()=>{drag=false;});
+  S.addEventListener("pointercancel",()=>{drag=false;});
+  function les(){
+    const t=tang(mx-C,my-C);
+    const sted=(my>C?"sør":"nord")+" og "+(mx>C?"øst":"vest");
+    $("v-les").innerHTML=`Markøren ligger ${sted} for sentrum. Lufta beveger seg mot <b>${mot(t[0],t[1])}</b>. Vinden kommer altså fra <b>${fra(t[0],t[1])}</b>. Vindstyrken er <b>${tett?"sterk, for isobarene ligger tett":"svak, for isobarene ligger langt fra hverandre"}</b>.`;
+  }
+  function tekst(){
+    const H=typ==="H";
+    const t=[
+     H?"Trykkgradientkraften peker fra høyt mot lavt trykk, altså <b>ut</b> fra høytrykket (oransje piler). Lufta begynner å bevege seg rett utover.":"Trykkgradientkraften peker fra høyt mot lavt trykk, altså <b>inn</b> mot lavtrykket (oransje piler). Lufta begynner å bevege seg rett innover.",
+     "På den nordlige halvkulen bøyer corioliskraften all bevegelse mot høyre (grønne piler). Etter hvert som farten øker, blir avbøyningen større, til kreftene er i balanse.",
+     H?"Kreftene er i balanse, og vinden blåser langs isobarene, <b>med klokka</b> rundt høytrykket. Lufta kommer aldri rett ut til lavtrykket. Nær bakken gir friksjon litt vind på tvers av isobarene, ut fra høytrykket.":"Kreftene er i balanse, og vinden blåser langs isobarene, <b>mot klokka</b> rundt lavtrykket. Nær bakken gir friksjon litt vind på tvers av isobarene, inn mot lavtrykket."][steg-1];
+    show("v-tekst",t,"info");
+  }
+  function sett(){
+    ["H","L"].forEach(k=>$("v-"+k).classList.toggle("on",k===typ));
+    $("v-tett").classList.toggle("on",tett);$("v-glis").classList.toggle("on",!tett);
+    [1,2,3].forEach(k=>$("v-s"+k).classList.toggle("on",k===steg));
+    tegn();tekst();les();}
+  $("v-H").onclick=()=>{typ="H";sett();};$("v-L").onclick=()=>{typ="L";sett();};
+  $("v-tett").onclick=()=>{tett=true;sett();};$("v-glis").onclick=()=>{tett=false;sett();};
+  [1,2,3].forEach(k=>$("v-s"+k).onclick=()=>{steg=k;sett();});
+  sett();
+  const mcq=[
+   ["Vinden går rett fra høytrykket til lavtrykket, så lavtrykket blir stoppet av vinden.",false,"Vinden går ikke rett fra høytrykk til lavtrykk. Corioliskraften bøyer den, og vinden blåser langs isobarene."],
+   ["Vinden blåser langs isobarene rundt høytrykket. Høydestrømmen og frontene ledes rundt høytrykket, i stedet for rett inn over Vestlandet. Det kalles blokkering.",true,"Riktig. Høytrykket blokkerer og leder lavtrykkene og frontene rundt seg."],
+   ["Høytrykk er tyngre enn lavtrykk, så lavtrykket kan ikke komme gjennom.",false,"Trykket er ikke en vekt som skyver. Det er trykkforskjellene og corioliskraften som styrer vinden."],
+   ["Lufta synker i høytrykket, så lavtrykket synker også og forsvinner.",false,"Synkende luft i høytrykket gir klarvær, men det forklarer ikke hvorfor lavtrykket ikke kommer fram."]
+  ];
+  const box=$("v-mc");
+  shuffle(mcq).forEach(o=>{const b=document.createElement("button");b.className="opt";b.textContent=o[0];b.onclick=()=>{[...box.children].forEach(c=>c.classList.remove("ok","no"));b.classList.add(o[1]?"ok":"no");show("v-mcfb",o[2],o[1]?"ok":"no");};box.appendChild(b);});
+})();
+
+/* ===== 2 TRÅG ===== */
+(function(){
+  const S=$("trag");
+  const yy=x=>130+55*Math.cos(2*Math.PI*(x-180)/720*1.0);
+  let d="M0 "+yy(0);for(let x=5;x<=720;x+=5)d+=" L"+x+" "+yy(x);
+  el("rect",{x:0,y:0,width:720,height:210,fill:"#eef3f6"},S);
+  el("path",{d,fill:"none",stroke:"#17566D","stroke-width":4},S);
+  el("text",{x:180,y:215-5,"text-anchor":"middle","font-size":13,"font-weight":"700",fill:"#17566D"},S,"");
+  // etiketter
+  el("text",{x:180,y:130+55+22,"text-anchor":"middle","font-size":14,"font-weight":"700",fill:"#17566D"},S,"Tråg");
+  el("text",{x:540,y:130-55-10,"text-anchor":"middle","font-size":14,"font-weight":"700",fill:"#C65F37"},S,"Rygg");
+  el("text",{x:8,y:20,"font-size":13,fill:"#10283F"},S,"Høyden (jetstrømmen). Lufta strømmer fra vest mot øst.");
+  for(let k=0;k<4;k++)arrow(S,20+k*10,40+k*6,70+k*10,40+k*6,"#7798B4",2);
+  el("line",{x1:0,y1:250,x2:720,y2:250,stroke:"#10283F","stroke-width":3},S);
+  el("text",{x:8,y:245,"font-size":12,fill:"#445a6b"},S,"Bakken");
+  const P=[["A",180,"Rett under tråget"],["B",330,"Øst for tråget"],["C",540,"Rett under ryggen"],["D",640,"Øst for ryggen"]];
+  const info={
+   A:["Nei. Rett under tråget er vindene i høyden jevne, og det er verken tydelig divergens eller konvergens. Mange tror at lavt trykk i høyden alltid gir lavt trykk ved bakken, men det er ikke slik.","no"],
+   B:["Riktig. Øst for tråget akselererer lufta ut av tråget, og strømlinjene spres. Det er <b>divergens i høyden</b>. Lufta under må stige for å fylle på, så trykket ved bakken faller og et lavtrykk kan utvikle seg.","ok"],
+   C:["Nei. Rett under ryggen er vindene i høyden jevne. Varm luft i ryggen gir ikke lavtrykk ved bakken.","no"],
+   D:["Nei. Øst for ryggen bremser lufta opp og hoper seg opp. Det er <b>konvergens i høyden</b>. Lufta presses nedover, og et høytrykk kan utvikle seg ved bakken.","no"]
+  };
+  P.forEach(p=>{
+    const g=el("g",{tabindex:0,role:"button","aria-label":p[1]+" "+p[2],cursor:"pointer"},S);
+    el("circle",{cx:p[1],cy:250,r:15,fill:"#fff",stroke:"#C65F37","stroke-width":3},g);
+    el("text",{x:p[1],y:256,"text-anchor":"middle","font-size":16,"font-weight":"700",fill:"#C65F37"},g,p[0]);
+    el("text",{x:p[1],y:288,"text-anchor":"middle","font-size":12,fill:"#10283F"},g,p[2]);
+    const fn=()=>{
+      [...S.querySelectorAll(".dyn")].forEach(n=>n.remove());
+      show("trag-fb",info[p[0]][0],info[p[0]][2-1]==="ok"?"ok":"no");
+      $("trag-fb").className="fb show "+info[p[0]][1];
+      if(p[0]==="B"){ // divergens-piler
+        [[-1,0],[1,0]].forEach(s=>{const a=el("g",{class:"dyn"},S);arrow(a,330,130+55*Math.cos(2*Math.PI*(330-180)/720)-12,330+s[0]*0+ (s[0]>0?70:-70),130+55*Math.cos(2*Math.PI*(330-180)/720)-12,"#17566D",3);});
+        const a=el("g",{class:"dyn"},S);arrow(a,330,236,330,170,"#3E8A5E",4);
+        el("text",{x:345,y:200,"font-size":12,"font-weight":"700",fill:"#3E8A5E",class:"dyn"},S,"stiger");
+        el("text",{x:330,y:88,"text-anchor":"middle","font-size":12,"font-weight":"700",fill:"#17566D",class:"dyn"},S,"divergens i høyden");
+        el("text",{x:330,y:237,"text-anchor":"middle","font-size":13,"font-weight":"700",fill:"#C65F37",class:"dyn"},S,"L");
+      }
+      if(p[0]==="D"){
+        const a=el("g",{class:"dyn"},S);arrow(a,590,150,640,150,"#17566D",3);const b=el("g",{class:"dyn"},S);arrow(b,695,150,642,150,"#17566D",3);
+        const c=el("g",{class:"dyn"},S);arrow(c,640,150,640,225,"#3E8A5E",4);
+        el("text",{x:640,y:136,"text-anchor":"middle","font-size":12,"font-weight":"700",fill:"#17566D",class:"dyn"},S,"konvergens");
+        el("text",{x:652,y:200,"font-size":12,"font-weight":"700",fill:"#3E8A5E",class:"dyn"},S,"synker");
+      }
+    };
+    g.addEventListener("click",fn);g.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();fn();}});
+  });
+})();
+
+/* ===== 3 FRONTER ===== */
+(function(){
+  const typer=[["varmfront","Varmfront","Varm luft skyver kald luft bort. Varm luft glir oppå den kalde. Jevn og langvarig nedbør og skyer som tykner."],
+    ["kaldfront","Kaldfront","Kald luft skyver seg under den varme og løfter den raskt. Byger, og ofte torden, rett ved fronten."],
+    ["okkludert","Okkludert front","Kaldfronten har tatt igjen varmfronten og løftet den varme lufta fra bakken. Lavtrykket er i ferd med å dø ut."],
+    ["stasjonaer","Stasjonær front","Fronten flytter seg ikke. Den varme og den kalde lufta ligger side ved side."]];
+  const S=$("fr-svg");let rekke=shuffle([0,1,2,3]),i=0;
+  function symbol(k){
+    S.innerHTML="";const y=45;
+    const hs=(x,col,dir)=>el("path",{d:`M${x} ${y} a9 9 0 0 ${dir>0?1:0} 18 0`,fill:col,stroke:col},S);
+    const tr=(x,col,dir)=>el("path",{d:`M${x} ${y} l9 ${-dir*14} l9 ${dir*14} z`,fill:col,stroke:col},S);
+    if(k===0){el("line",{x1:10,y1:y,x2:290,y2:y,stroke:"#C0392B","stroke-width":3},S);for(let x=30;x<280;x+=50)hs(x,"#C0392B",1);}
+    if(k===1){el("line",{x1:10,y1:y,x2:290,y2:y,stroke:"#2A6DB5","stroke-width":3},S);for(let x=30;x<280;x+=50)tr(x,"#2A6DB5",1);}
+    if(k===2){el("line",{x1:10,y1:y,x2:290,y2:y,stroke:"#7A4E8C","stroke-width":3},S);let a=true;for(let x=30;x<280;x+=50){if(a)hs(x,"#7A4E8C",1);else tr(x,"#7A4E8C",1);a=!a;}}
+    if(k===3){el("line",{x1:10,y1:y,x2:290,y2:y,stroke:"#2A6DB5","stroke-width":3},S);
+      for(let x=20;x<270;x+=100){el("line",{x1:x-6,y1:y,x2:x+52,y2:y,stroke:"#C0392B","stroke-width":3},S);hs(x+8,"#C0392B",1);tr(x+60,"#2A6DB5",-1);}
+      // stasjonær: røde halvsirkler på ene siden, blå trekanter på den andre
+    }
+  }
+  function vis(){
+    if(i>=4){S.innerHTML="";el("text",{x:150,y:50,"text-anchor":"middle","font-size":16,fill:"#17566D"},S,"Ferdig! Trykk Start på nytt for flere.");$("fr-opts").innerHTML='<button id="fr-n">Start på nytt</button>';$("fr-n").onclick=()=>{rekke=shuffle([0,1,2,3]);i=0;vis();$("fr-fb").className="fb";};return;}
+    symbol(rekke[i]);const box=$("fr-opts");box.innerHTML="";
+    shuffle([0,1,2,3]).forEach(k=>{const b=document.createElement("button");b.className="opt";b.textContent=typer[k][1];
+      b.onclick=()=>{if(k===rekke[i]){b.classList.add("ok");show("fr-fb","Riktig. <b>"+typer[k][1]+".</b> "+typer[k][2],"ok");i++;setTimeout(vis,2200);}else{b.classList.add("no");show("fr-fb","Ikke helt. Se på symbolene på linjen, halvsirkler eller trekanter, og farge. Prøv igjen.","no");}};box.appendChild(b);});
+  }
+  vis();
+  // B analyse/prognose/satellitt
+  const st=[["Viser et beregnet vær for i morgen kl. 12.","prognose"],["Gir den beste beskrivelsen av været nå, med observasjoner og et tidligere modellvarsel.","analyse"],["Lyse områder er høye og kalde skytopper.","satellitt"],["Isobarer og fronter tegnet for et tidspunkt som allerede er gått.","analyse"],["Viser skyer, men ikke trykk og vind direkte.","satellitt"],["Usikkerheten øker jo lenger fram i tid det gjelder.","prognose"]];
+  const A=$("ap");let ap=0;
+  shuffle(st).forEach(s=>{const d=document.createElement("div");d.style.margin="6px 0";d.innerHTML=`<span>${s[0]}</span><br>`;
+    ["analyse","prognose","satellitt"].forEach(k=>{const b=document.createElement("button");b.textContent=k[0].toUpperCase()+k.slice(1)+(k==="satellitt"?"bilde":"skart");
+      b.onclick=()=>{const rett=s[1]===k;[...d.querySelectorAll("button")].forEach(x=>x.classList.remove("ok","no"));b.classList.add(rett?"ok":"no");d.dataset.r=rett?"1":"0";
+        const alle=[...A.children],ferdig=alle.filter(x=>x.dataset.r==="1").length;show("ap-fb",ferdig===alle.length?"Alle riktige. Husk at et analysekart <b>ikke</b> er rå målinger, og ikke en prognose, men en beste beskrivelse av nå.":ferdig+" av "+alle.length+" riktige så langt.",ferdig===alle.length?"ok":"info");};d.appendChild(b);});A.appendChild(d);});
+  // C skyer
+  const sit=["Varmfronten nærmer seg, og regnet kommer om et halvt døgn.","Varmfronten er over deg, og det regner jevnt i mange timer.","Kaldfronten passerer med kraftige byger og torden.","Kald og stille vintermorgen med inversjon.","Høytrykk en sommerdag, der lufta stiger i bobler."];
+  const sky=[["Cirrus, tynne høye fjærskyer",0],["Nimbostratus, tykt grått skylag",1],["Cumulonimbus, høye tordenskyer",2],["Stratus eller tåke nær bakken",3],["Cumulus humilis, små hvite haugskyer",4]];
+  const SK=$("sk");sky.forEach((s,k)=>{const d=document.createElement("div");d.style.margin="6px 0";
+    d.innerHTML=`<label>${s[0]}<br></label>`;const sel=document.createElement("select");sel.innerHTML='<option value="">Velg situasjon</option>'+shuffle(sit.map((t,j)=>[t,j])).map(x=>`<option value="${x[1]}">${x[0]}</option>`).join("");sel.dataset.rett=s[1];d.appendChild(sel);SK.appendChild(d);});
+  $("sk-sjekk").onclick=()=>{let n=0;[...SK.querySelectorAll("select")].forEach(s=>{const ok=s.value===s.dataset.rett;if(ok)n++;s.style.borderColor=ok?"#2e7d4f":"#b3402a";});
+    show("sk-fb",n===5?"Alle fem riktige. Cirrus kommer foran varmfronten, nimbostratus ligger i selve frontsonen, og cumulonimbus hører til kaldfronten.":n+" av 5 riktige. Tenk på rekkefølgen av skyer når en varmfront nærmer seg, og hva som skiller stabil og ustabil luft.",n===5?"ok":"no");};
+  // D satellitt
+  const sp=[["Mørke områder på et infrarødt bilde kan være skyfrie områder med høytrykk.",true],["Frontene på analysekartet ligger der det er lange, buede skybånd på bildet.",true],["Bildet og kartet må ha samme tidspunkt for å kunne sammenlignes.",true],["Et lyst område betyr alltid at det regner der.",false],["Høytrykk gir stigende luft som løser opp skyene.",false],["Skyfritt vær betyr at det aldri kommer nedbør de neste dagene.",false]];
+  const SA=$("sat");shuffle(sp).forEach(s=>{const l=document.createElement("label");l.className="momkort";l.innerHTML=`<input type="checkbox"> ${s[0]}`;l.dataset.rett=s[1]?"1":"0";SA.appendChild(l);});
+  $("sat-sjekk").onclick=()=>{let ok=0;[...SA.children].forEach(l=>{const v=l.querySelector("input").checked,r=l.dataset.rett==="1";l.className="momkort "+(v===r?"rett":"feil");if(v===r)ok++;});
+    show("sat-fb",ok===sp.length?"Alt riktig. I høytrykk synker lufta og varmes, og skyene løses opp. Lyse områder på et infrarødt bilde betyr kalde skytopper, ikke nødvendigvis regn.":ok+" av "+sp.length+" riktige. Rød ramme er feil. I høytrykk <b>synker</b> lufta, og lyse områder er kalde skytopper.",ok===sp.length?"ok":"no");};
+})();
+
+/* ===== 4 LO OG LE ===== */
+(function(){
+  const S=$("fjell");
+  const t0=$("f-t0"),zb=$("f-zb"),zt=$("f-zt");
+  function tegn(){
+    const T0=+t0.value,Zb=+zb.value,Zt=+zt.value;
+    $("f-t0v").textContent=komma(T0,0);$("f-zbv").textContent=Zb;$("f-ztv").textContent=Zt;
+    S.innerHTML="";
+    const hy=z=>270-z/2500*200;
+    el("polygon",{points:`0,270 230,${hy(Zt)} 460,270`,fill:"#c9d4da",stroke:"#17566D","stroke-width":2},S);
+    el("line",{x1:0,y1:hy(Zb),x2:460,y2:hy(Zb),stroke:"#7798B4","stroke-dasharray":"5 4"},S);
+    el("text",{x:6,y:hy(Zb)-4,"font-size":11,fill:"#17566D"},S,"skybase");
+    const sky=Zb<Zt;
+    // luftens vei
+    const Tb=T0-Zb/100*1.0, Ttopp=Tb-Math.max(0,Zt-Zb)/100*0.6, Tle=sky?Ttopp+Zt/100*1.0:T0-(Zt/100)*1.0+Zt/100*1.0;
+    const x1=40,xb=40+190*(Zb/Zt),xt=230,xl=405;
+    if(sky){arrow(S,x1,262,xb,hy(Zb)+2,"#C65F37",3);arrow(S,xb,hy(Zb),xt-4,hy(Zt)+3,"#17566D",3);}
+    else{arrow(S,x1,262,xt-4,hy(Zt)+3,"#C65F37",3);}
+    arrow(S,xt+10,hy(Zt)+4,xl,262,"#C65F37",3);
+    function pkt(x,y,txt,col,dy){el("circle",{cx:x,cy:y,r:5,fill:col},S);el("text",{x:x,y:y+dy,"text-anchor":"middle","font-size":12,"font-weight":"700",fill:"#10283F"},S,txt);}
+    pkt(x1,262,komma(T0,1)+" °C","#10283F",-9);
+    if(sky)pkt(xb,hy(Zb),komma(Tb,1)+" °C","#10283F",-8);
+    pkt(xt,hy(Zt),komma(sky?Ttopp:T0-Zt/100,1)+" °C","#10283F",-9);
+    pkt(xl,262,komma(sky?Tle:T0,1)+" °C","#10283F",-9);
+    el("text",{x:60,y:292,"font-size":12,fill:"#445a6b"},S,"Losiden (vest)");
+    el("text",{x:370,y:292,"font-size":12,fill:"#445a6b",},S,"Lesiden");
+    let ut;
+    if(!sky){ut=`Skybasen ligger over fjelltoppen. Det blir <b>ingen sky og ingen nedbør</b>, og lufta følger tørradiabaten både opp og ned. Temperaturen er den samme nede på begge sider (${komma(T0,1)} °C). Flytt skybasen under toppen for å se lo og le.`;}
+    else{const dT=Tle-T0;
+      ut=`<b>Opp til skybasen</b> (${Zb} m) avkjøles lufta med 1 °C per 100 m: ${komma(T0,1)} − ${komma(Zb/100,0)} = <b>${komma(Tb,1)} °C</b>.<br><b>Fra skybasen til toppen</b> (${Zt-Zb} m) avkjøles den med 0,6 °C per 100 m, fordi kondensasjon frigjør latent varme: ${komma(Tb,1)} − ${komma((Zt-Zb)/100*0.6,2)} = <b>${komma(Ttopp,1)} °C</b>.<br><b>Ned på lesiden</b> (${Zt} m) varmes lufta tørradiabatisk med 1 °C per 100 m, for den er ikke mettet lenger: ${komma(Ttopp,1)} + ${komma(Zt/100,0)} = <b>${komma(Tle,1)} °C</b>.<br>Nede på lesiden er lufta <b>${komma(dT,1)} °C varmere</b> enn nede på losiden. Det er forskjellen mellom 1 og 0,6 °C per 100 m over de ${Zt-Zb} m i skyen (0,4 × ${komma((Zt-Zb)/100,0)}).<br>Lufta er også <b>tørrere</b>, fordi en stor del av vanndampen har falt ut som nedbør på losiden.`;}
+    show("f-ut",ut,"info");
+  }
+  [t0,zb,zt].forEach(x=>x.addEventListener("input",tegn));tegn();
+  const p=[["Tørradiabaten er 1 °C per 100 m.",true],["Fuktigadiabaten er 1 °C per 100 m.",false],["Latent varme gjør at lufta avkjøles mindre per 100 m når den stiger i en sky.",true],["Lufta følger fuktigadiabaten ned på lesiden, fordi den er mettet.",false],["Miljøgradienten er det samme som fuktigadiabaten.",false],["Lufta på lesiden er tørrere, bl.a. fordi vannet har falt ut som nedbør på losiden.",true]];
+  const AD=$("adi");shuffle(p).forEach(s=>{const l=document.createElement("label");l.className="momkort";l.innerHTML=`<input type="checkbox"> ${s[0]}`;l.dataset.rett=s[1]?"1":"0";AD.appendChild(l);});
+  $("adi-sjekk").onclick=()=>{let ok=0;[...AD.children].forEach(l=>{const v=l.querySelector("input").checked,r=l.dataset.rett==="1";l.className="momkort "+(v===r?"rett":"feil");if(v===r)ok++;});
+    show("adi-fb",ok===p.length?"Alt riktig. Fuktigadiabaten er 0,6 °C per 100 m i denne boken, og lufta følger den bare mens den er mettet og stiger.":ok+" av "+p.length+" riktige. Tørradiabaten er 1 °C per 100 m, fuktigadiabaten 0,6 °C per 100 m (latent varme), og miljøgradienten er noe annet, nemlig den faktiske temperaturendringen i lufta rundt.",ok===p.length?"ok":"no");};
+})();
+
+/* ===== 5 INVERSJON ===== */
+(function(){
+  const O=D.oslo,sl=$("i-t"),S=$("prof"),R=$("serie");
+  const HB=94,HT=528,DZ=(HT-HB)/100;
+  function tegnSerie(t){
+    R.innerHTML="";const x0=44,x1=365,y0=15,y1=185;
+    const X=h=>x0+(x1-x0)*h/24,Y=v=>y1-(y1-y0)*(v+10)/(14); // -10..4
+    for(let v=-10;v<=4;v+=2){el("line",{x1:x0,y1:Y(v),x2:x1,y2:Y(v),stroke:"#e0e7ec"},R);el("text",{x:x0-4,y:Y(v)+4,"text-anchor":"end","font-size":10,fill:"#445a6b"},R,v.toString().replace("-","−"));}
+    for(let h=0;h<=24;h+=6)el("text",{x:X(h),y:y1+14,"text-anchor":"middle","font-size":10,fill:"#445a6b"},R,String(h).padStart(2,"0"));
+    el("text",{x:(x0+x1)/2,y:y1+30,"text-anchor":"middle","font-size":11,fill:"#10283F"},R,"Klokken (UTC), 17. februar 2025");
+    el("text",{x:10,y:12,"font-size":11,fill:"#10283F"},R,"°C");
+    [[1,"#C65F37","Blindern (94 m)"],[2,"#17566D","Tryvannshøgda (528 m)"]].forEach((s,k)=>{
+      el("polyline",{points:O.map(r=>X(r[0])+","+Y(r[s[0]])).join(" "),fill:"none",stroke:s[1],"stroke-width":2.5,"stroke-dasharray":k?"6 3":""},R);
+      el("text",{x:x0+8+k*140,y:y1+48,"font-size":11,fill:s[1]},R,s[2]);});
+    el("line",{x1:X(t),y1:y0,x2:X(t),y2:y1,stroke:"#10283F","stroke-width":1.5},R);
+  }
+  function tegnProfil(t){
+    S.innerHTML="";const row=O[t],tb=row[1],tt=row[2];
+    const x0=50,x1=360,y0=300,y1=30;const X=v=>x0+(x1-x0)*(v+15)/21,Y=h=>y0-(y0-y1)*(h-HB)/(HT-HB);
+    for(let v=-15;v<=6;v+=3){el("line",{x1:X(v),y1:y1-5,x2:X(v),y2:y0+5,stroke:"#e0e7ec"},S);el("text",{x:X(v),y:y0+20,"text-anchor":"middle","font-size":10,fill:"#445a6b"},S,String(v).replace("-","−"));}
+    el("text",{x:200,y:y0+34,"text-anchor":"middle","font-size":11,fill:"#10283F"},S,"Temperatur (°C)");
+    el("text",{x:4,y:y1-12,"font-size":11,fill:"#10283F"},S,"Høyde (m)");
+    el("text",{x:6,y:Y(HB)+4,"font-size":10,fill:"#445a6b"},S,"94");el("text",{x:6,y:Y(HT)+4,"font-size":10,fill:"#445a6b"},S,"528");
+    const g=(tt-tb)/DZ; // °C per 100 m
+    el("line",{x1:X(tb),y1:Y(HB),x2:X(tt),y2:Y(HT),stroke:g>0?"#7A4E8C":"#17566D","stroke-width":4},S);
+    // tørradiabat for sammenligning
+    el("line",{x1:X(tb),y1:Y(HB),x2:X(tb-DZ),y2:Y(HT),stroke:"#C65F37","stroke-dasharray":"6 4","stroke-width":2},S);
+    el("text",{x:50,y:y0+50,"font-size":11,fill:"#C65F37"},S,"Rød stiplet linje viser luftpakken som løftes (tørradiabat)");
+    el("circle",{cx:X(tb),cy:Y(HB),r:6,fill:"#C65F37"},S);el("circle",{cx:X(tt),cy:Y(HT),r:6,fill:"#17566D"},S);
+    el("text",{x:X(tb)+9,y:Y(HB)-2,"font-size":12,"font-weight":"700",fill:"#C65F37"},S,komma(tb,1)+" °C");
+    el("text",{x:X(tt)+9,y:Y(HT)+4,"font-size":12,"font-weight":"700",fill:"#17566D"},S,komma(tt,1)+" °C");
+    const pk=tb-DZ;
+    let tydn,kl;
+    if(g>0){tydn=`Temperaturen <b>øker</b> med høyden (${komma(g,2)} °C per 100 m). Det er en <b>inversjon</b>.`;kl="inv";}
+    else if(g>-1){tydn=`Temperaturen avtar med bare ${komma(-g,2)} °C per 100 m, altså mindre enn tørradiabaten på 1 °C per 100 m. Lagdelingen er <b>stabil</b>, men det er ikke noe lokk.`;kl="stab";}
+    else{tydn=`Temperaturen avtar med ${komma(-g,2)} °C per 100 m. Det er <b>ustabilt</b>.`;kl="ust";}
+    const sammenl=pk<tt?`Løftes en luftpakke fra bakken til Tryvannshøgdas høyde, blir den ${komma(pk,1)} °C. Det er <b>kaldere</b> enn lufta rundt (${komma(tt,1)} °C), så den synker tilbake.`:`Løftes en luftpakke fra bakken til Tryvannshøgdas høyde, blir den ${komma(pk,1)} °C. Det er varmere enn lufta rundt, så den fortsetter å stige.`;
+    let tillegg="";
+    if(t>=2&&t<=8&&g>0)tillegg="<br>Natt og tidlig morgen. Bakken har emittert langbølget stråling hele natta, og lufta nærmest bakken er avkjølt ved konduksjon. Eksosen blir fanget under det varme laget.";
+    if(t>=10&&t<=16)tillegg="<br>Sola har varmet bakken. Lufta nærmest bakken varmes ved konduksjon og stiger ved konveksjon, og lufta blandes. Forurensningen fordeles i et større luftvolum.";
+    if(t===9)tillegg="<br>Rundt kl. 09 er temperaturen omtrent lik på begge stasjonene. Inversjonen er på vei bort.";
+    show("i-ut",`<b>Kl. ${String(t).padStart(2,"0")} UTC.</b> Blindern ${komma(tb,1)} °C, Tryvannshøgda ${komma(tt,1)} °C. ${tydn}<br>${sammenl}${tillegg}`,"info");
+    $("i-tv").textContent=String(t).padStart(2,"0");
+  }
+  function opp(){const t=+sl.value;tegnProfil(t);tegnSerie(t);}
+  sl.addEventListener("input",opp);opp();
+  const steg=["Natta er skyfri og nesten vindstille, og bakken emitterer langbølget stråling.","Bakken blir kald.","Lufta nærmest bakken avkjøles ved konduksjon.","Den kalde og tunge lufta blir liggende i bunnen av dalen.","Temperaturen øker med høyden, lagdelingen blir stabil, og eksosen blir fanget."];
+  let neste=0;const B=$("inv-steg");
+  shuffle(steg.map((t,i)=>[t,i])).forEach(s=>{const b=document.createElement("button");b.className="stegkort";b.textContent=s[0];
+    b.onclick=()=>{if(b.classList.contains("done"))return;if(s[1]===neste){b.classList.add("done");neste++;b.textContent=neste+". "+s[0];if(neste===5)show("inv-fb","Riktig rekkefølge. Husk å bruke ordene <b>emitterer</b> og <b>konduksjon</b> i svaret, og å vise til tall fra figuren.","ok");else show("inv-fb","Riktig. Hva kommer så?","info");}
+      else{b.classList.add("wrong");setTimeout(()=>b.classList.remove("wrong"),700);show("inv-fb","Ikke den neste. Tenk på hva som skjer først, helt fra stråling til en stabil lagdeling.","no");}};B.appendChild(b);});
+})();
+
+/* ===== 6 GRAFER ===== */
+(function(){
+  const S=$("graf");let sett="pors",oppg=null;
+  const cfg={
+    pors:{data:D.pors,tid:(h)=>{const t=24+0+h; const dag=25+Math.floor((12+h)/24)-1; const kl=(12+h)%24; return (Math.floor((12+h)/24)===0?"24.":Math.floor((12+h)/24)===1?"25.":"26.")+" okt. kl. "+String(kl).padStart(2,"0")+" UTC";},
+      enh:"mm",tittel:"Nedbør summert fra 24. oktober kl. 12 UTC, Porsgrunn",ymax:50,ytick:10,xmax:48,xtick:12,xlab:h=>{const k=(12+h)%24;const d=24+Math.floor((12+h)/24);return String(k).padStart(2,"0")+" ("+d+".10.)";},
+      oppg:[["25. oktober kl. 06","26. oktober kl. 00",18,36],["25. oktober kl. 06","25. oktober kl. 18",18,30],["24. oktober kl. 18","25. oktober kl. 06",6,18]],tol:3},
+    yasi:{data:D.yasi,tid:(h)=>{const d=30+Math.floor(h/24);const k=h%24;return (d>31?(d-31)+". feb.":d+". jan.")+" kl. "+String(k).padStart(2,"0")+" UTC";},
+      enh:"m/s",tittel:"Sterkeste middelvind i syklonen Yasi",ymax:80,ytick:10,xmax:108,xtick:24,xlab:h=>{const d=30+Math.floor(h/24);return (d>31?(d-31)+". feb.":d+". jan.");},
+      oppg:[["31. januar kl. 00","1. februar kl. 12",24,60],["1. februar kl. 00","2. februar kl. 00",48,72],["31. januar kl. 12","1. februar kl. 12",36,60]],tol:3}};
+  function interp(data,h){for(let i=0;i<data.length-1;i++){if(h>=data[i][0]&&h<=data[i+1][0]){const f=(h-data[i][0])/(data[i+1][0]-data[i][0]);return data[i][1]+f*(data[i+1][1]-data[i][1]);}}return data[data.length-1][1];}
+  function tegn(){
+    const c=cfg[sett];S.innerHTML="";const x0=60,x1=620,y0=30,y1=270;
+    const X=h=>x0+(x1-x0)*h/c.xmax,Y=v=>y1-(y1-y0)*v/c.ymax;
+    for(let v=0;v<=c.ymax;v+=c.ytick){el("line",{x1:x0,y1:Y(v),x2:x1,y2:Y(v),stroke:"#e0e7ec"},S);el("text",{x:x0-6,y:Y(v)+4,"text-anchor":"end","font-size":11,fill:"#445a6b"},S,String(v));}
+    for(let h=0;h<=c.xmax;h+=c.xtick){el("line",{x1:X(h),y1:y0,x2:X(h),y2:y1+4,stroke:"#e0e7ec"},S);el("text",{x:X(h),y:y1+18,"text-anchor":"middle","font-size":11,fill:"#445a6b"},S,c.xlab(h));}
+    el("text",{x:x0,y:16,"font-size":13,"font-weight":"700",fill:"#10283F"},S,c.tittel);
+    el("text",{x:14,y:150,"font-size":11,fill:"#445a6b",transform:"rotate(-90 14 150)","text-anchor":"middle"},S,c.enh==="mm"?"Nedbør (mm)":"Vind (m/s)");
+    el("polyline",{points:c.data.map(r=>X(r[0])+","+Y(r[1])).join(" "),fill:"none",stroke:sett==="pors"?"#17566D":"#C65F37","stroke-width":3},S);
+    const lin=el("line",{x1:x0,y1:y0,x2:x0,y2:y1,stroke:"#10283F","stroke-width":1.2,visibility:"hidden"},S);
+    const dot=el("circle",{r:6,fill:"#10283F",visibility:"hidden"},S);
+    const rect=el("rect",{x:x0,y:y0,width:x1-x0,height:y1-y0,fill:"transparent",cursor:"crosshair"},S);
+    function mv(e){const r=S.getBoundingClientRect();const px=(e.clientX-r.left)*640/r.width;let h=(px-x0)/(x1-x0)*c.xmax;h=Math.max(0,Math.min(c.xmax,h));
+      const v=interp(c.data,h);lin.setAttribute("x1",X(h));lin.setAttribute("x2",X(h));lin.setAttribute("visibility","visible");dot.setAttribute("cx",X(h));dot.setAttribute("cy",Y(v));dot.setAttribute("visibility","visible");
+      $("g-les").innerHTML=`<b>${c.tid(Math.round(h))}</b>, verdi ca. <b>${komma(v,0)} ${c.enh}</b>`;}
+    rect.addEventListener("pointermove",mv);rect.addEventListener("pointerdown",mv);
+  }
+  function nyOppg(){
+    const c=cfg[sett];const o=c.oppg[Math.floor(Math.random()*c.oppg.length)];
+    const v1=interp(c.data,o[2]),v2=interp(c.data,o[3]);oppg={fasit:v2-v1,v1,v2,o,c};
+    $("g-spm").textContent=sett==="pors"?`Hvor mye nedbør ble målt fra ${o[0]} til ${o[1]}?`:`Hvor mye økte den sterkeste vinden fra ${o[0]} til ${o[1]}?`;
+    $("g-enh").textContent=c.enh;$("g-sv").value="";$("g-fb").className="fb";}
+  function sjekk(){
+    const v=parseFloat($("g-sv").value);if(isNaN(v)){show("g-fb","Skriv et tall først.","no");return;}
+    const f=oppg.fasit,c=oppg.c;
+    if(Math.abs(v-f)<=c.tol)show("g-fb",`Riktig. Slutt ${komma(oppg.v2,0)} − start ${komma(oppg.v1,0)} = <b>${komma(f,0)} ${c.enh}</b>. Svar mellom ${komma(f-c.tol,0)} og ${komma(f+c.tol,0)} godtas, siden avlesning aldri er helt nøyaktig.`,"ok");
+    else if(Math.abs(v-oppg.v2)<=c.tol)show("g-fb",`Dette er verdien ved slutten (ca. ${komma(oppg.v2,0)} ${c.enh}), ikke økningen. Trekk fra verdien ved starten (ca. ${komma(oppg.v1,0)}).`,"no");
+    else show("g-fb",`Ikke helt. Les av begge verdiene (ca. ${komma(oppg.v1,0)} ved start og ${komma(oppg.v2,0)} ved slutt), og trekk start fra slutt.`,"no");}
+  function sa(k){sett=k;$("g-pors").classList.toggle("on",k==="pors");$("g-yasi").classList.toggle("on",k==="yasi");$("g-les").innerHTML="";tegn();nyOppg();}
+  $("g-pors").onclick=()=>sa("pors");$("g-yasi").onclick=()=>sa("yasi");$("g-sjekk").onclick=sjekk;$("g-ny").onclick=nyOppg;
+  sa("pors");
+})();
+
+/* ===== 7 SVARBYGGER ===== */
+(function(){
+  const T=[
+   {id:"11",tittel:"Oppgave 11, lo og le",oppg:"Bruk figur A og forklar hvorfor det falt mest nedbør vest for de høyeste fjellene og nesten ingenting øst for 9° Ø, og hvorfor lufta blir både varmere og tørrere når den kommer ned på lesiden.",
+    svar:"Lufta blir løftet opp fjellet og avkjøles. Det blir sky og regn på vestsiden. På lesiden blir lufta tørr og varm fordi regnet er borte.",
+    mom:[["Orografisk løft og avkjøling på losiden, med kondensasjon og nedbør",1],["Tørradiabat opp til skybasen, deretter fuktigadiabat",0],["Latent varme gjør at fuktigadiabaten er mindre (0,6 mot 1 °C per 100 m)",0],["Vannet har falt ut som nedbør, så lufta er tørrere",1],["Tørradiabat på vei ned lesiden, 1 °C per 100 m",0],["Tall eller plassering fra figuren (topp rundt 6° Ø, nesten ingenting ved 9° Ø)",0]],
+    forslag:"Eksempel på tillegg. «Lufta stiger først tørradiabatisk, 1 °C per 100 m, til skybasen. Der kondenserer vanndampen, og latent varme frigjøres, så lufta avkjøles bare 0,6 °C per 100 m videre opp. Figur A viser at nedbøren topper rundt 6° Ø. På lesiden synker lufta umettet og varmes med 1 °C per 100 m, så den ender varmere enn den var i samme høyde på losiden. Nedbøren er nesten borte ved 9° Ø.»"},
+   {id:"15",tittel:"Oppgave 15, lokk over byen",oppg:"Forklar hvorfor eksos og røyk blir liggende over Oslo om natta og morgenen 17. februar, og hvorfor lufta ble renere midt på dagen. Få med hvordan bakken og lufta nær bakken blir avkjølt om natta og varmet om dagen, og bruk figur B.",
+    svar:"Om natta er det inversjon i Oslo. Da er lufta stabil, og eksosen blir liggende under lokket. På dagen blir det varmere, og lufta blandes.",
+    mom:[["Inversjon, lest av figur B med tall (varmere på Tryvannshøgda enn på Blindern)",0],["Bakken emitterer langbølget stråling om natta, og lufta nær bakken avkjøles ved konduksjon",0],["Stabil lagdeling, så eksosen ikke stiger (lokk)",1],["Sola varmer bakken om dagen, og lufta varmes ved konduksjon",0],["Konveksjon om dagen og blanding i et større luftvolum",0],["Figuren midt på dagen (kl. 14 kaldere på Tryvannshøgda, inversjonen er brutt)",0]],
+    forslag:"Eksempel på tillegg. «Kl. 04 var det −9 °C på Blindern og −5,5 °C på Tryvannshøgda, så det var en inversjon. Bakken emitterte langbølget stråling under den skyfrie natta og ble kald, og lufta nærmest bakken ble avkjølt ved konduksjon. Utover dagen varmet sola bakken, og lufta nær bakken ble varmet ved konduksjon og steg ved konveksjon. Kl. 14 var det 3 °C på Blindern og omtrent 0 °C på Tryvannshøgda, så inversjonen var brutt, og eksosen ble blandet i et mye større luftvolum.»"},
+   {id:"19",tittel:"Oppgave 19, energitransport",oppg:"Forklar hvorfor det må fraktes energi fra tropene mot polene, og hvordan atmosfæren frakter den. Svaret skal handle om overskudd og underskudd i figur C a), Hadley-cellen og latent varme, og lavtrykk og Rossbybølger på våre breddegrader. Bruk også figur C b).",
+    svar:"Tropene får mer sol enn polene, så det blir overskudd ved ekvator. Hadley-cellen frakter varm luft mot polene. Rossbybølger og lavtrykk frakter også varme.",
+    mom:[["Overskudd og underskudd i figur C a), med breddegrader (ca. 36° S til 37° N)",0],["Hadley-cellen: luft stiger ved ekvator og synker ved 30°",0],["Latent varme: fordamping nær havet og frigjøring når dampen kondenserer",0],["Lavtrykk og Rossbybølger på midlere breddegrader tar over",1],["Lavtrykkene frakter varm luft nordover og kald luft sørover",0],["Figur C b): atmosfæren frakter mest, størst ved ca. 37° N, havet bidrar mest i tropene",0]],
+    forslag:"Eksempel på tillegg. «Figur C a) viser overskudd mellom omtrent 36° S og 37° N og underskudd mot polene. I Hadley-cellen stiger varm og fuktig luft ved ekvator. Vanndampen kondenserer, latent varme frigjøres, og lufta strømmer mot polene i høyden og synker ved 30°. På midlere breddegrader frakter lavtrykkene varm luft nordover foran kaldfronten og kald luft sørover bak. Figur C b) viser at transporten er størst rundt 37° N, og at atmosfæren frakter mer enn havet nord for omtrent 10–12° N, mens havet betyr mest i tropene.»"},
+   {id:"23",tittel:"Oppgave 23, værvarsel for Bergen",oppg:"Lag et værvarsel for Bergen for tirsdag 24. november kl. 12 UTC. Varselet skal si noe om temperatur, skydekke, nedbør og vind. Begrunn varselet med figur D1–D4, og forklar hvorfor lavtrykket ved De britiske øyer ikke kommer fram til Bergen.",
+    svar:"Det er høytrykk ved Bergen, så det blir fint og tørt vær. Det blir lite vind. Lavtrykket kommer ikke fordi høytrykket går mot lavtrykket.",
+    mom:[["Varsler alle fire elementene (temperatur, skydekke, nedbør og vind)",0],["Vindretningen med klokka rundt høytrykket, og vindstyrke ut fra avstanden mellom isobarene",0],["Synkende luft i høytrykket gir få skyer, og satellittbildet (D3) brukes",0],["Kalde, klare netter og fare for tåke eller lave skyer",0],["Blokkering holder lavtrykk og fronter igjen",0],["Vurderer hvor sikker prognosen er",0]],
+    forslag:"Eksempel på tillegg. «Bergen ligger sør og vest for høytrykkssenteret, og vinden går med klokka, så den blir svak fra øst eller sørøst, for isobarene ligger langt fra hverandre. I høytrykket synker lufta og varmes, og satellittbildet viser skyfritt over Vestlandet. Netter blir kalde og klare, med fare for tåke. Høytrykket blokkerer, så frontene ved De britiske øyer ledes rundt det. Prognosen er sikrest for høytrykket og mer usikker for tåken.»"}
+  ];
+  let cur=0;
+  const tabs=$("sb-tabs");T.forEach((t,i)=>{const b=document.createElement("button");b.textContent="Oppgave "+t.id;b.onclick=()=>vis(i);tabs.appendChild(b);});
+  function vis(i){
+    cur=i;[...tabs.children].forEach((b,k)=>b.classList.toggle("on",k===i));const t=T[i];
+    $("sb-tittel").textContent=t.tittel;$("sb-oppg").textContent=t.oppg;$("sb-svar").textContent="«"+t.svar+"»";
+    const m=$("sb-mom");m.innerHTML="";t.mom.forEach(x=>{const l=document.createElement("label");l.className="momkort";l.innerHTML=`<input type="checkbox"> ${x[0]}`;l.dataset.til=x[1];m.appendChild(l);});
+    $("sb-fb").className="fb";$("sb-forslag").className="fb info";}
+  $("sb-sjekk").onclick=()=>{
+    const t=T[cur];let rett=0,mangler=0;
+    [...$("sb-mom").children].forEach(l=>{const v=l.querySelector("input").checked,til=l.dataset.til==="1";
+      if(til){l.className="momkort rett";rett++;if(!v)l.title="Dette var med i svaret";}
+      else{l.className="momkort "+(v?"feil":"mangler");mangler++;}});
+    show("sb-fb",`Grønt står i svaret. Gult mangler i svaret. Rødt er krysset av, men står ikke i svaret. Svaret har ${rett} av ${t.mom.length} momenter, og det er ${t.mom.length-rett} som mangler.`,"info");
+    show("sb-forslag",t.forslag,"info");};
+  vis(0);
+})();
+</script>
+</body>
+</html>
