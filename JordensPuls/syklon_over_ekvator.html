@@ -61,6 +61,7 @@ input[type=range]{width:100%;accent-color:var(--oransje);min-height:44px}
 .rad.valgt .s{background:var(--oransje)}
 .rad b{white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
 figure{margin:16px 0}
+.boks figure img{display:block;width:100%;height:auto;border:1px solid var(--linje);border-radius:6px;background:#fff}
 .kart{position:relative;height:clamp(320px,58vw,480px);background:var(--sea);border-radius:6px;overflow:hidden}
 .kart svg{position:absolute;inset:0;width:100%;height:100%}
 svg text{font:600 13px var(--sans);fill:var(--tekst);paint-order:stroke;stroke:var(--sea);stroke-width:4px;stroke-linejoin:round}
@@ -140,10 +141,17 @@ footer{max-width:860px;margin:0 auto;padding:0 max(4vw,16px) 40px;font:.9rem/1.5
 <tr><td>Vamei</td><td>2001</td><td>Sør-Kinahavet</td><td class="n">1,4°N</td></tr>
 <tr><td>Sarah</td><td>1956</td><td>Stillehavet</td><td class="n">ca. 2,2°N som storm</td></tr></tbody></table></div>
 <p class="liten">Kilder: IBTrACS v04r01 (NOAA NCEI); Chang, Liu og Kuo (2003), Geophysical Research Letters, om Vamei.</p>
-<div class="boks fo"><div class="t"><span aria-hidden="true">🔍 </span>Fordypning: tvillingsykloner</div><div class="i"><p>Når sterk vestavind blåser langs ekvator, for eksempel under en aktiv fase av Madden–Julian-oscillasjonen (MJO), får luften rotasjon på begge sider av ekvator. Da kan det dannes to sykloner samtidig, én på hver halvkule, som speilbilder av hverandre. Hver av dem blir på sin side. Et kjent eksempel er Fani og Lorna i april 2019. Hvis et system skulle krysse, er problemet ikke at rotasjonen må snu brått. Problemet er at luften som strømmer inn fra den andre halvkula, har rotasjon i motsatt retning, så systemet bremses ned.</p></div></div>
-<div class="boks op"><div class="t"><span aria-hidden="true">✏️ </span>Oppgave 4 (10 min)</div><div class="i"><ol>
+<div class="boks fo"><div class="t"><span aria-hidden="true">🔍 </span>Fordypning: tvillingsykloner</div><div class="i"><p>Når sterk vestavind blåser langs ekvator, for eksempel under en aktiv fase av Madden–Julian-oscillasjonen (MJO), får luften rotasjon på begge sider av ekvator. Da kan det dannes to sykloner samtidig, én på hver halvkule, som speilbilder av hverandre. Hver av dem blir på sin side. Et kjent eksempel er Fani og Lorna i april 2019. Hvis et system skulle krysse, er problemet ikke at rotasjonen må snu brått. Problemet er at luften som strømmer inn fra den andre halvkula, har rotasjon i motsatt retning, så systemet bremses ned.</p>
+<p>Bertrand og Kaani er et slikt par. 8. desember 2026 lå Bertrand ved ca. 6,5°S og Kaani ved ca. 3,5°N, nesten på samme lengdegrad. Bertrand ble den sterkeste syklonen som er registrert så nær ekvator på den sørlige halvkule (125 kt ved 6,9°S, foreløpige tall fra JTWC), og avstanden mellom tvillingene var mindre enn for noe tidligere par i Det indiske hav der begge var stormer.</p>
+<figure><img src="syklon_fig/twin_kart.png" alt="Kart over vind og virvling i 850 hPa 8. desember 2026 kl. 06 UTC. Kaani ved ca. 4°N roterer mot klokka, Bertrand ved ca. 6–7°S roterer med klokka, og mellom dem blåser vestavind langs ekvator." width="1600" height="1530" loading="lazy">
+<figcaption>Vind (strømlinjer) og relativ virvling i 850 hPa, 8. des. kl. 06 UTC. Positiv virvling (oransje) betyr rotasjon mot klokka, negativ (blå) med klokka.</figcaption></figure>
+<figure><img src="syklon_fig/twin_hovmoller.png" alt="Diagram over vinden i øst–vest-retning i 850 hPa langs ekvator 6.–8. desember 2026. En sone med vestavind på 10–15 m/s følger de to syklonsentrene vestover fra ca. 84°Ø til 80°Ø." width="1600" height="990" loading="lazy">
+<figcaption>Vind i øst–vest-retning langs ekvator (850 hPa, snitt 2°S–2°N) 6.–8. des. Hver rad er ett tidspunkt; prikkene og trekantene viser hvor syklonsentrene lå. Data: ECMWF open data (CC BY 4.0). Figurene er laget av Elisabeth med hjelp av KI.</figcaption></figure></div></div>
+<div class="boks op"><div class="t"><span aria-hidden="true">✏️ </span>Oppgave 4 (15 min)</div><div class="i"><ol>
 <li>Vamei regnes ofte som rekordholderen, mens JTWC-sporet for Agni ligger nærmere ekvator. Hvorfor kan to varslingssentre få ulike posisjoner for samme syklon?</li>
-<li>Før satellittene kom på 1960-tallet, ble sykloner langt ute på havet ofte ikke oppdaget. Hva betyr det for påstanden «aldri i den observerte historien»?</li></ol>
+<li>Før satellittene kom på 1960-tallet, ble sykloner langt ute på havet ofte ikke oppdaget. Hva betyr det for påstanden «aldri i den observerte historien»?</li>
+<li>Se på kartet over Bertrand og Kaani. Hvilken vei roterer hver av virvlene, og hvordan ser du det på strømlinjene? Forklar hvorfor vinden langs ekvator mellom dem blåser fra vest.</li>
+<li>Se på diagrammet over vinden langs ekvator. Hvor sterk er vestavinden, og hva skjer med den mens syklonene flytter seg?</li></ol>
 <label for="s4" class="liten">Svaret ditt</label><textarea id="s4" data-svar></textarea></div></div>
 
 <h2 id="del5">5 Drøfting</h2>
