@@ -1,0 +1,61 @@
+/* Dynamisk KI – forside og områdesider i designprofilen til Jordens puls. Lys og mørk modus. */
+:root {
+  --midnattsbla: #10283F; --havbla: #17566D; --bolgeturkis: #57979E; --disbla: #7798B4;
+  --brent-oransje: #C65F37; --rav: #F3A348; --varmt-sjoskum: #F5EAD0;
+  --tekst: var(--midnattsbla); --bakgrunn: #FFFFFF; --overskrift: var(--havbla); --lenke: var(--havbla);
+  --linje: #C9CDC6; --dempet: #3E5468; --flate: #E5ECEF; --flate-tittel: #BED0D6;
+  --font-tekst: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --font-titler: "Source Sans 3", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --tekst: #F5EAD0; --bakgrunn: #10283F; --overskrift: #B0BDC1; --lenke: #96B8B2;
+    --linje: #12384F; --dempet: #CFC6B2; --flate: #113047; --flate-tittel: #133A51;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bakgrunn); color: var(--tekst); font-family: var(--font-tekst);
+       font-size: 1.0625rem; line-height: 1.65; }
+.hopp { position: absolute; left: -999px; top: 0; background: var(--bakgrunn); color: var(--lenke);
+        padding: .5rem 1rem; font-family: var(--font-titler); }
+.hopp:focus { left: 1rem; z-index: 10; }
+.topp, main, footer { max-width: 60rem; margin: 0 auto; padding: 0 1.25rem; }
+.topp { border-bottom: 1px solid var(--linje); padding-top: 1rem; padding-bottom: .75rem;
+        font-family: var(--font-titler); display: flex; flex-wrap: wrap; gap: .25rem 1rem; align-items: baseline; }
+.merke { font-weight: 700; font-size: 1.2rem; color: var(--overskrift); text-decoration: none; }
+.pakke { color: var(--dempet); font-size: .95rem; }
+h1, h2, h3 { font-family: var(--font-titler); font-weight: 600; color: var(--overskrift); line-height: 1.25; }
+h1 { font-size: 2.2rem; margin: 2rem 0 .5rem; }
+h2 { font-size: 1.4rem; margin: 2.25rem 0 .75rem; }
+a { color: var(--lenke); text-underline-offset: .15em; }
+a:focus-visible { outline: 3px solid var(--rav); outline-offset: 2px; }
+.ingress { font-size: 1.2rem; margin-top: 0; }
+
+/* store knapper på forsiden */
+.knapper { list-style: none; padding: 0; margin: 2rem 0; display: grid; gap: 1.25rem;
+           grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); }
+.knapp { display: flex; flex-direction: column; gap: .35rem; height: 100%; min-height: 11rem;
+         padding: 1.25rem 1.25rem 1rem; text-decoration: none; color: var(--tekst);
+         background: var(--flate); border: 1px solid var(--linje); border-left: 6px solid var(--havbla);
+         border-radius: 6px; transition: transform .15s, box-shadow .15s; }
+.knapp:hover, .knapp:focus-visible { transform: translateY(-2px); box-shadow: 0 4px 14px rgba(16,40,63,.15); }
+.knapp .ikon { font-size: 2rem; line-height: 1; }
+.knapp-tittel { font-family: var(--font-titler); font-weight: 600; font-size: 1.35rem; color: var(--overskrift); }
+.knapp-tekst { font-size: 1rem; line-height: 1.5; flex: 1; }
+.knapp-antall { font-family: var(--font-titler); font-size: .9rem; color: var(--dempet); }
+.om { border-top: 1px solid var(--linje); margin-top: 2.5rem; }
+
+/* områdesider */
+.sti { font-family: var(--font-titler); font-size: .95rem; margin-top: 1.25rem; color: var(--dempet); }
+h1 .ikon { margin-right: .3rem; }
+.ressurser { list-style: none; padding: 0; margin: 0; display: grid; gap: .75rem;
+             grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); }
+.ressurser li { border: 1px solid var(--linje); border-left: 4px solid var(--bolgeturkis); border-radius: 6px;
+                padding: .7rem .9rem; }
+.ressurser a { font-family: var(--font-titler); font-weight: 600; font-size: 1.08rem; }
+.ressurser p { margin: .3rem 0 0; font-size: .98rem; line-height: 1.5; }
+.lapp { font-family: var(--font-titler); font-size: .78rem; font-weight: 600; margin-left: .5rem;
+        padding: .05rem .45rem; border-radius: 999px; border: 1px solid var(--dempet); color: var(--dempet);
+        vertical-align: .1em; }
+footer { border-top: 1px solid var(--linje); margin-top: 3rem; padding-top: 1rem; padding-bottom: 2rem;
+         font-family: var(--font-titler); font-size: .9rem; color: var(--dempet); }
