@@ -2,8 +2,9 @@
 
     python verktoy/lag_sider.py
 
-Sidene bruker designprofilen til Jordens puls (felles/stil.css) og selvhostede fonter
-(felles/fonts/, SIL Open Font License). Ingenting hentes fra eksterne tjenester.
+Forsiden og de fleste områdesidene bruker fargeprofilen «PGelisa på tur» (felles/pgelisa/).
+Geofag 2-siden bruker designprofilen til Jordens puls (felles/jordenspuls/). Fontene er selvhostet
+(SIL Open Font License), og ingenting hentes fra eksterne tjenester.
 Den gamle fillisten, som viser alle filer i repoet, ligger i filer.html.
 
 Laget av Elisabeth Engum med kodestøtte fra KI-assistenten Claude (Anthropic), 2026.
@@ -22,29 +23,32 @@ OM_TEKST = """<p>Dynamisk KI startet som en del av et Dekom-utviklingsprosjekt o
 <p>Arbeidet har jeg tatt med meg videre. Her samler jeg ressursene, og flere av dem er i bruk i læringsaktiviteter. De første ble laget med Google Gemini og Perplexity høsten 2025, og de nyere er laget med Claude. KI har vært et verktøy i arbeidet, og jeg har laget og vurdert ressursene som faglærer.</p>"""
 
 
-def side(tittel, innhold, sti_til_rot=""):
+PROFIL_GEOFAG2 = {"geofag2"}     # områder som bruker designprofilen til Jordens puls
+
+
+def side(tittel, innhold, profil="pgelisa", sti_til_rot=""):
     return f"""<!DOCTYPE html>
 <html lang="nb">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{E(tittel)}</title>
-<link rel="stylesheet" href="{sti_til_rot}felles/fonter.css">
-<link rel="stylesheet" href="{sti_til_rot}felles/stil.css">
+<link rel="stylesheet" href="{sti_til_rot}felles/{profil}/fonter.css">
+<link rel="stylesheet" href="{sti_til_rot}felles/{profil}/stil.css">
 </head>
 <body>
 <a class="hopp" href="#innhold">Hopp til innholdet</a>
-<header class="topp">
-<a class="merke" href="{sti_til_rot}index.html">Dynamisk KI</a>
-<span class="pakke">Ressurser til undervisning, laget med KI</span>
-</header>
+<header class="topp"><div class="topp-indre">
+<a class="merke merke-navn" href="{sti_til_rot}index.html">Dynamisk KI</a>
+<span class="pakke undertittel">Ressurser til undervisning, laget med KI</span>
+</div></header>
 <main id="innhold">
 {innhold}
 </main>
-<footer>
+<footer><div class="bunn-indre">
 <p>Innholdet er laget av Elisabeth Engum og er lisensiert under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.no" rel="license">CC BY-NC-SA 4.0</a>. Ressursene er laget med hjelp av KI-tjenestene Google Gemini, Perplexity og Claude.</p>
 <p><a href="{sti_til_rot}filer.html">Alle filer i samlingen</a> · <a href="https://github.com/PGelisa/DynamiskKI">Kildekoden på GitHub</a></p>
-</footer>
+</div></footer>
 </body>
 </html>
 """
@@ -60,7 +64,7 @@ def forside():
         f'<span class="ikon" aria-hidden="true">{o["ikon"]}</span>'
         f'<span class="knapp-tittel">{E(o["tittel"])}</span>'
         f'<span class="knapp-tekst">{E(o["ingress"])}</span>'
-        f'<span class="knapp-antall">{antall(o)} ressurser</span></a></li>'
+        f'<span class="knapp-antall">{antall(o)} {"ressurs" if antall(o) == 1 else "ressurser"}</span></a></li>'
         for o in OMRADER)
     innhold = f"""<h1>Dynamisk KI</h1>
 <p class="ingress">Animasjoner, interaktive modeller, oppgaver og undervisningsopplegg laget med kunstig intelligens, fritt tilgjengelig for undervisning.</p>
@@ -85,7 +89,8 @@ def omradeside(o):
     innhold = (f'<nav class="sti" aria-label="Brødsmuler"><a href="index.html">Forside</a> / {E(o["tittel"])}</nav>\n'
                f'<h1><span class="ikon" aria-hidden="true">{o["ikon"]}</span> {E(o["tittel"])}</h1>\n'
                f'<p class="ingress">{E(o["ingress"])}</p>\n' + "\n".join(deler))
-    return side(f'{o["tittel"]} · Dynamisk KI', innhold)
+    profil = "jordenspuls" if o["id"] in PROFIL_GEOFAG2 else "pgelisa"
+    return side(f'{o["tittel"]} · Dynamisk KI', innhold, profil)
 
 
 def main():

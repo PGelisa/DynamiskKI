@@ -13,7 +13,8 @@ Samlingen startet som en del av et Dekom-utviklingsprosjekt om KI i undervisning
 | `filer.html` | Den gamle fillisten, som viser alle filer i repoet |
 | `JordensPuls/`, `Geografi/`, `SosPed/`, `Undervisningsopplegg/` | Ressursene. Adressene endres ikke, fordi mange er lenket fra itslearning |
 | `opplegg/` | Ferdige opplegg flyttet hit fra arbeidsrepoet geo-ideer (uten løsningsforslag) |
-| `felles/` | Stil (designprofilen til Jordens puls) og selvhostede fonter (Source Sans 3 og Source Serif 4, SIL OFL) |
+| `felles/pgelisa/` | Fargeprofilen «PGelisa på tur» med fontene Bricolage Grotesque og Atkinson Hyperlegible. Brukes på forsiden og de fleste områdesidene |
+| `felles/jordenspuls/` | Designprofilen til Jordens puls med fontene Source Sans 3 og Source Serif 4. Brukes på Geofag 2-siden |
 | `verktoy/` | `ressurser.py` (hva som vises hvor) og `lag_sider.py` (lager forsiden og områdesidene) |
 
 ## Slik legger du til eller fjerner en ressurs

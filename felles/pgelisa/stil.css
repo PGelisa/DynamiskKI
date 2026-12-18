@@ -1,0 +1,92 @@
+/* Dynamisk KI i fargeprofilen «PGelisa på tur» (Claude Design, 19.11.2026).
+   Roller fra profilen, lys og mørk modus. Geofag 2-sidene bruker i stedet felles/jordenspuls/. */
+:root {
+  --skum: #F6F9F7; --flate: #FFFFFF; --flate-tonet: #DCF0EC;
+  --tekst: #0B2B2E; --tekst-dempet: #4F5E5D;
+  --linje: #D2D9D8; --linje-sterk: #6B7B79;
+  --merke: #13A091; --merke-pa: #06201E; --merke-tekst: #06695F;
+  --dyp: #0E4A52; --dyp-pa: #FFFFFF;
+  --aksent-sol: #F7D63B; --aksent-sol-pa: #2B2400;
+  --fokus: #06695F;
+  --font-titler: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --font-tekst: "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
+  --radius-sm: 4px; --radius-md: 10px; --radius-lg: 24px;
+  --space-1: 4px; --space-2: 8px; --space-4: 16px; --space-8: 32px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --skum: #0B2224; --flate: #12302F; --flate-tonet: #173F3D;
+    --tekst: #EAF3F0; --tekst-dempet: #D2D9D8;
+    --linje: #2C4A48; --linje-sterk: #98A9A7;
+    --merke: #3FBBAB; --merke-tekst: #70D2C3;
+    --dyp: #2D646C;
+    --fokus: #C9D43C;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--skum); color: var(--tekst); font-family: var(--font-tekst);
+       font-size: 17px; line-height: 27px; }
+a { color: var(--merke-tekst); text-decoration: underline; text-underline-offset: .15em; }
+:focus-visible { outline: 2px solid var(--fokus); outline-offset: 2px; }
+
+.hopp { position: absolute; left: -999px; top: 0; background: var(--skum); color: var(--merke-tekst);
+        padding: var(--space-2) var(--space-4); }
+.hopp:focus { left: var(--space-4); z-index: 10; }
+
+/* toppfelt og bunntekst i dyp */
+.topp { background: var(--dyp); color: var(--dyp-pa); }
+.topp-indre, main, .bunn-indre { max-width: 62rem; margin: 0 auto; padding: 0 1.25rem; }
+.topp-indre { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--space-1) var(--space-4);
+              padding-top: var(--space-4); padding-bottom: var(--space-4); }
+.topp a { color: var(--dyp-pa); }
+.topp :focus-visible, footer :focus-visible { outline-color: var(--aksent-sol); }
+.merke-navn { font-family: var(--font-titler); font-weight: 700; font-size: 22px; text-decoration: none; }
+.topp .undertittel { font-size: 15px; opacity: .9; }
+
+h1, h2, h3 { font-family: var(--font-titler); color: var(--tekst); }
+h1 { font-size: 36px; line-height: 42px; font-weight: 700; margin: var(--space-8) 0 var(--space-2); }
+h2 { font-size: 26px; line-height: 32px; font-weight: 600; margin: var(--space-8) 0 var(--space-4); }
+h3 { font-size: 20px; line-height: 26px; font-weight: 600; }
+.ingress { font-size: 20px; line-height: 30px; margin-top: 0; max-width: 46rem; }
+
+/* store knapper på forsiden: kort på flate med linje-ramme og en kvartsirkel i hjørnet */
+.knapper { list-style: none; padding: 0; margin: var(--space-8) 0; display: grid; gap: var(--space-4);
+           grid-template-columns: repeat(auto-fit, minmax(16.5rem, 1fr)); }
+.knapp { position: relative; overflow: hidden; display: flex; flex-direction: column; gap: var(--space-2);
+         height: 100%; min-height: 12rem; padding: var(--space-4) var(--space-4) var(--space-4);
+         text-decoration: none; color: var(--tekst); background: var(--flate);
+         border: 1px solid var(--linje); border-radius: var(--radius-md); }
+.knapp::after { content: ""; position: absolute; top: -48px; right: -48px; width: 96px; height: 96px;
+                border-radius: 50%; background: var(--flate-tonet); transition: background .15s; }
+.knapp:hover { border-color: var(--linje-sterk); }
+.knapp:hover::after { background: var(--merke); }
+.knapp .ikon { font-size: 30px; line-height: 1; position: relative; z-index: 1; }
+.knapp-tittel { font-family: var(--font-titler); font-weight: 700; font-size: 22px; line-height: 28px; position: relative; z-index: 1; }
+.knapp-tekst { flex: 1; }
+.knapp-antall { font-size: 14px; line-height: 20px; color: var(--tekst-dempet); }
+
+/* om samlingen: tonet flate med bølgebue */
+.om { position: relative; overflow: hidden; background: var(--flate-tonet); border-radius: var(--radius-lg);
+      padding: var(--space-4) var(--space-8) var(--space-4) var(--space-8); margin: var(--space-8) 0; }
+.om::before { content: ""; position: absolute; bottom: -70px; right: -70px; width: 140px; height: 140px;
+              border-radius: 50%; border: 18px solid var(--merke); opacity: .6; }
+.om > * { position: relative; max-width: 46rem; }
+.om h2 { margin-top: var(--space-4); }
+
+/* områdesider */
+.sti { font-size: 15px; margin-top: var(--space-4); color: var(--tekst-dempet); }
+.sti a { color: var(--merke-tekst); }
+.ressurser { list-style: none; padding: 0; margin: 0; display: grid; gap: var(--space-4);
+             grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); }
+.ressurser li { background: var(--flate); border: 1px solid var(--linje); border-radius: var(--radius-md);
+                padding: var(--space-4); }
+.ressurser a { font-family: var(--font-titler); font-weight: 600; font-size: 19px; line-height: 25px; }
+.ressurser p { margin: var(--space-1) 0 0; font-size: 16px; line-height: 24px; }
+.lapp { display: inline-block; font-family: var(--font-titler); font-size: 13px; line-height: 16px; font-weight: 700;
+        text-transform: uppercase; letter-spacing: .06em; margin-left: var(--space-2);
+        padding: 2px var(--space-2); border-radius: var(--radius-sm); background: var(--flate-tonet); color: var(--tekst);
+        vertical-align: .15em; }
+
+footer { background: var(--dyp); color: var(--dyp-pa); margin-top: var(--space-8); }
+.bunn-indre { padding-top: var(--space-4); padding-bottom: var(--space-8); font-size: 15px; line-height: 22px; }
+footer a { color: var(--dyp-pa); }

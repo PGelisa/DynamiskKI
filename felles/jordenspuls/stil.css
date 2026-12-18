@@ -19,7 +19,7 @@ body { margin: 0; background: var(--bakgrunn); color: var(--tekst); font-family:
 .hopp { position: absolute; left: -999px; top: 0; background: var(--bakgrunn); color: var(--lenke);
         padding: .5rem 1rem; font-family: var(--font-titler); }
 .hopp:focus { left: 1rem; z-index: 10; }
-.topp, main, footer { max-width: 60rem; margin: 0 auto; padding: 0 1.25rem; }
+.topp-indre, main, .bunn-indre { max-width: 60rem; margin: 0 auto; padding: 0 1.25rem; width: 100%; }
 .topp { border-bottom: 1px solid var(--linje); padding-top: 1rem; padding-bottom: .75rem;
         font-family: var(--font-titler); display: flex; flex-wrap: wrap; gap: .25rem 1rem; align-items: baseline; }
 .merke { font-weight: 700; font-size: 1.2rem; color: var(--overskrift); text-decoration: none; }
