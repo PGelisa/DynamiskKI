@@ -36,11 +36,13 @@ a { color: var(--merke-tekst); text-decoration: underline; text-underline-offset
 /* toppfelt og bunntekst i dyp */
 .topp { background: var(--dyp); color: var(--dyp-pa); }
 .topp-indre, main, .bunn-indre { max-width: 62rem; margin: 0 auto; padding: 0 1.25rem; }
-.topp-indre { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--space-1) var(--space-4);
+.topp-indre { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-1) var(--space-4);
               padding-top: var(--space-4); padding-bottom: var(--space-4); }
 .topp a { color: var(--dyp-pa); }
 .topp :focus-visible, footer :focus-visible { outline-color: var(--aksent-sol); }
-.merke-navn { font-family: var(--font-titler); font-weight: 700; font-size: 22px; text-decoration: none; }
+.merke-navn { font-family: var(--font-titler); font-weight: 700; font-size: 22px; text-decoration: none;
+              display: inline-flex; align-items: center; gap: 12px; }
+.logo { width: 36px; height: 36px; flex: none; }
 .topp .undertittel { font-size: 15px; opacity: .9; }
 
 h1, h2, h3 { font-family: var(--font-titler); color: var(--tekst); }

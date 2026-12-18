@@ -27,6 +27,9 @@ PROFIL_GEOFAG2 = {"geofag2"}     # områder som bruker designprofilen til Jorden
 
 
 def side(tittel, innhold, profil="pgelisa", sti_til_rot=""):
+    # Mikromerket fra «PGelisa på tur» (under 40 px) står i toppfeltet på sidene i den profilen
+    logo = (f'<img class="logo" src="{sti_til_rot}felles/pgelisa/pgelisa-merke-mikro.svg" alt="" width="36" height="36">'
+            if profil == "pgelisa" else "")
     return f"""<!DOCTYPE html>
 <html lang="nb">
 <head>
@@ -35,11 +38,12 @@ def side(tittel, innhold, profil="pgelisa", sti_til_rot=""):
 <title>{E(tittel)}</title>
 <link rel="stylesheet" href="{sti_til_rot}felles/{profil}/fonter.css">
 <link rel="stylesheet" href="{sti_til_rot}felles/{profil}/stil.css">
+<link rel="icon" href="{sti_til_rot}felles/pgelisa/pgelisa-merke-mikro.svg" type="image/svg+xml">
 </head>
 <body>
 <a class="hopp" href="#innhold">Hopp til innholdet</a>
 <header class="topp"><div class="topp-indre">
-<a class="merke merke-navn" href="{sti_til_rot}index.html">Dynamisk KI</a>
+<a class="merke merke-navn" href="{sti_til_rot}index.html">{logo}Dynamisk KI</a>
 <span class="pakke undertittel">Ressurser til undervisning, laget med KI</span>
 </div></header>
 <main id="innhold">
