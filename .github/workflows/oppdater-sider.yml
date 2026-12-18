@@ -1,0 +1,56 @@
+# Lager forsiden og områdesidene på nytt hver gang en HTML-fil eller verktoy/ endres på main.
+# Nye ressurser plasseres ut fra meta-linjene i filen (se README). Endringene committes tilbake til main,
+# og GitHub Pages bygges på nytt.
+name: Oppdater forsiden
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "**.html"
+      - "verktoy/**"
+      - ".github/workflows/oppdater-sider.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: oppdater-sider
+  cancel-in-progress: false
+
+jobs:
+  oppdater:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Lag forsiden og områdesidene
+        run: python verktoy/lag_sider.py
+
+      - name: Commit hvis noe er endret
+        id: commit
+        run: |
+          if git diff --quiet; then
+            echo "Ingen endringer på forsiden."
+            echo "endret=nei" >> "$GITHUB_OUTPUT"
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -A index.html *.html
+            git commit -m "Oppdater forsiden automatisk"
+            git push
+            echo "endret=ja" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Be GitHub Pages bygge siden på nytt
+        if: steps.commit.outputs.endret == 'ja'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds"
