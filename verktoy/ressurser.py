@@ -20,6 +20,7 @@ OMRADER = [
                 ("JordensPuls/Provetrening/Gjennomgang_kap9-14.html", "Gjennomgang av prøven i kapittel 9–14", "Gjennomgang og løsningsforslag etter prøven.", []),
                 ("JordensPuls/Repetisjon_kap9-14.html", "Repetisjon kapittel 9–14", "Repetisjon av atmosfære- og værkapitlene.", []),
                 ("Geofag2Quiz.html", "Mestermøte: den store avslutningsquizen", "Lagquiz med kategorier og poeng til siste time.", []),
+                ("JordensPuls/Viva-voce/index.html", "Viva voce i Geofag 2", "Hva viva voce er, hvordan en økt er bygd opp, og hvordan du forbereder deg.", []),
                 ("JordensPuls/Viva-voce/Viva_voce_kap3_straaling.html", "Viva voce, kapittel 3: Stråling", "Forberedelse til muntlig samtale om stråling.", []),
             ]),
             ("Stråling, temperatur og ozon", [
