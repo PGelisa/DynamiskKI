@@ -59,3 +59,49 @@ h1 .ikon { margin-right: .3rem; }
         vertical-align: .1em; }
 footer { border-top: 1px solid var(--linje); margin-top: 3rem; padding-top: 1rem; padding-bottom: 2rem;
          font-family: var(--font-titler); font-size: .9rem; color: var(--dempet); }
+
+/* ---------- artikler: brødtekst, tabeller og bokssystemet (Jordens puls) ---------- */
+:root {
+  --km-k: #F3A348; --km-b: #FEF5EB; --km-t: #FCE5CC; --km-r: #FAD6AD; --km-f: #5F5342;
+  --be-k: #C65F37; --be-b: #F9EDE9; --be-t: #EFD2C7; --be-r: #E5B7A5; --be-f: #503B3C;
+  --ek-k: #3E8A5E; --ek-b: #EAF2ED; --ek-t: #C9DED2; --ek-r: #A8CAB7; --ek-f: #204A4A;
+  --fo-k: #7798B4; --fo-b: #F0F4F7; --fo-t: #D9E2EA; --fo-r: #C2D1DD; --fo-f: #344F68;
+  --op-k: #17566D; --op-b: #E5ECEF; --op-t: #BED0D6; --op-r: #97B3BD; --op-f: #12384F;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --km-k: #F4B56A; --km-b: #393E41; --km-t: #6B5943; --km-r: #987244; --km-f: #F4D5A7;
+    --be-k: #D2825D; --be-b: #31323E; --be-t: #593E3C; --be-r: #7D493A; --be-f: #E7C0A2;
+    --ek-k: #6CA27A; --ek-b: #183A45; --ek-t: #224F4B; --ek-r: #2C6352; --ek-f: #BECDAE;
+    --fo-k: #96ACBB; --fo-b: #233C54; --fo-t: #39556E; --fo-r: #4E6B85; --fo-f: #CFD1C8;
+    --op-k: #4E7B86; --op-b: #113047; --op-t: #133A51; --op-r: #14445B; --op-f: #B2BEB2;
+  }
+}
+main.artikkel { max-width: 46rem; }
+.artikkel h2 { margin-top: 2.5rem; }
+.artikkel table { border-collapse: collapse; width: 100%; margin: 1.25rem 0; font-family: var(--font-titler);
+                  font-size: .97rem; line-height: 1.45; }
+.artikkel th, .artikkel td { text-align: left; vertical-align: top; padding: .5rem .6rem; border-bottom: 1px solid var(--linje); }
+.artikkel th { font-weight: 600; color: var(--overskrift); border-bottom: 2px solid var(--overskrift); }
+.tre-deler { list-style: none; padding: 0; counter-reset: del; display: grid; gap: 1rem;
+             grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); }
+.tre-deler li { counter-increment: del; border-top: 3px solid var(--havbla); padding-top: .5rem; }
+.tre-deler li::before { content: "0" counter(del); font-family: var(--font-titler); font-weight: 700;
+                        color: var(--dempet); font-size: .9rem; }
+.tre-deler h3 { margin: .1rem 0 .3rem; font-size: 1.15rem; }
+.tre-deler p { margin: 0; }
+.boks { margin: 1.5rem 0; border-radius: 6px; overflow: hidden; border: 1px solid var(--r);
+        border-left: 6px solid var(--k); background: var(--b); }
+.boks-tittel { background: var(--t); color: var(--f); font-family: var(--font-titler); font-weight: 600;
+               font-size: 1.05rem; padding: .5rem .9rem; display: block; }
+.boks-innhold { padding: .25rem .9rem .6rem; }
+.boks .ikon { margin-right: .3rem; }
+details.boks > summary { cursor: pointer; list-style: none; }
+details.boks > summary::-webkit-details-marker { display: none; }
+details.boks > summary::after { content: " ▸"; }
+details.boks[open] > summary::after { content: " ▾"; }
+.boks-kompetansemaal { --k: var(--km-k); --b: var(--km-b); --t: var(--km-t); --r: var(--km-r); --f: var(--km-f); }
+.boks-begrep         { --k: var(--be-k); --b: var(--be-b); --t: var(--be-t); --r: var(--be-r); --f: var(--be-f); }
+.boks-eksempel       { --k: var(--ek-k); --b: var(--ek-b); --t: var(--ek-t); --r: var(--ek-r); --f: var(--ek-f); }
+.boks-fordypning     { --k: var(--fo-k); --b: var(--fo-b); --t: var(--fo-t); --r: var(--fo-r); --f: var(--fo-f); }
+.boks-oppgaver       { --k: var(--op-k); --b: var(--op-b); --t: var(--op-t); --r: var(--op-r); --f: var(--op-f); }

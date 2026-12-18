@@ -45,15 +45,11 @@ OMRADER = [
             ("Værsystemer og værvarsling", [
                 ("JordensPuls/kap12_oppgaver.html", "Quiz: Fronter og sterke lavtrykk", "Oppgaver til kapittel 12.", ["2025"]),
                 ("JordensPuls/Kap14_fraMaalingTilVarsel.html", "Fra måling til varsel", "14 interaktive modeller og quiz til kapittel 14 om værvarsling.", []),
-                ("JordensPuls/vaervarsling.html", "Moderne værvarsling", "Interaktiv guide til værvarsling.", ["2025"]),
-                ("JordensPuls/Perplex/vaervarsling-prosess/index.html", "Værvarsling, interaktiv læring", "Prosessen fra observasjon til varsel.", ["2025"]),
                 ("JordensPuls/syklon_over_ekvator.html", "Syklon over ekvator?", "Elevoppgave om tvillingsyklonene og syklonen Bertrand i desember 2026.", []),
             ]),
             ("Havet", [
                 ("opplegg/2026-12-nazare-bolger/index.html", "Kjempebølgene ved Nazaré", "Helt opplegg om storsjøen 20. desember 2026: bakgrunn, oppgaver og ekte varsler.", ["opplegg"]),
                 ("JordensPuls/havvannskalkulator.html", "Havvannskalkulator", "Regn ut tetthet i havvann fra temperatur, salinitet og trykk (TEOS-10).", []),
-                ("JordensPuls/havbølger-læringsapp/index.html", "Havbølger", "Læringsapp om havbølger.", ["2025"]),
-                ("JordensPuls/vindBolger.html", "Hvordan vind skaper bølger", "Fra vind til bølger på havet.", ["2025"]),
             ]),
             ("Klima", [
                 ("JordensPuls/klima/scenarier.html", "Framtidens klima: SSP-scenarioene", "Forstå klimascenarioene fra IPCC.", []),
