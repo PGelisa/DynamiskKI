@@ -50,6 +50,7 @@ OMRADER = [
                 ("JordensPuls/syklon_over_ekvator.html", "Syklon over ekvator?", "Elevoppgave om tvillingsyklonene og syklonen Bertrand i desember 2026.", []),
             ]),
             ("Havet", [
+                ("opplegg/2026-12-nazare-bolger/index.html", "Kjempebølgene ved Nazaré", "Helt opplegg om storsjøen 20. desember 2026: bakgrunn, oppgaver og ekte varsler.", ["opplegg"]),
                 ("JordensPuls/havvannskalkulator.html", "Havvannskalkulator", "Regn ut tetthet i havvann fra temperatur, salinitet og trykk (TEOS-10).", []),
                 ("JordensPuls/havbølger-læringsapp/index.html", "Havbølger", "Læringsapp om havbølger.", ["2025"]),
                 ("JordensPuls/vindBolger.html", "Hvordan vind skaper bølger", "Fra vind til bølger på havet.", ["2025"]),
@@ -58,6 +59,17 @@ OMRADER = [
                 ("JordensPuls/klima/scenarier.html", "Framtidens klima: SSP-scenarioene", "Forstå klimascenarioene fra IPCC.", []),
                 ("JordensPuls/klima/baerekraftigProblemlosning.html", "Bærekraftig problemløsning", "Arbeidsark om historiske løsninger som ble klimaproblemer.", []),
                 ("karbonkretslop.svg", "Karbonkretsløpet", "Figur av karbonkretsløpet.", ["2025"]),
+            ]),
+        ],
+    },
+    {
+        "id": "opplegg",
+        "ikon": "🌊",
+        "tittel": "Opplegg om aktuelle hendelser",
+        "ingress": "Ferdige opplegg bygd på ekte vær- og havhendelser, med bakgrunnstekst, figurer og oppgaver.",
+        "grupper": [
+            ("Geofag 2", [
+                ("opplegg/2026-12-nazare-bolger/index.html", "Kjempebølgene ved Nazaré, 20. desember 2026", "Hvorfor blir surfebølgene så store ved Nazaré? Dønning, bølgefysikk ved undervannskløfta, varsler fra ECMWF og IPMA, og kildekritikk av et Instagram-innlegg.", []),
             ]),
         ],
     },

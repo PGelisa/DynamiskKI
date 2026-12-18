@@ -1,0 +1,175 @@
+/* Jordens puls – designprofil (Geofag 2, 2. utgave), brukt på opplegget om Nazaré.
+   Farger og bokser fra jordens-puls-designprofil. Lys og mørk modus. */
+
+:root {
+  --midnattsbla: #10283F;
+  --havbla: #17566D;
+  --bolgeturkis: #57979E;
+  --disbla: #7798B4;
+  --brent-oransje: #C65F37;
+  --rav: #F3A348;
+  --solgull: #FFDA88;
+  --varmt-sjoskum: #F5EAD0;
+
+  --tekst: var(--midnattsbla);
+  --bakgrunn: #FFFFFF;
+  --overskrift: var(--havbla);
+  --lenke: var(--havbla);
+  --linje: #C9CDC6;
+  --dempet: #3E5468;
+  --flate: #F3F6F7;
+  --font-tekst: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --font-titler: "Source Sans 3", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  /* bokser, lys modus: kantlinje, bakgrunn, tittelfelt, ramme, tittelfarge */
+  --km-k: #F3A348; --km-b: #FEF5EB; --km-t: #FCE5CC; --km-r: #FAD6AD; --km-f: #5F5342;
+  --be-k: #C65F37; --be-b: #F9EDE9; --be-t: #EFD2C7; --be-r: #E5B7A5; --be-f: #503B3C;
+  --ek-k: #3E8A5E; --ek-b: #EAF2ED; --ek-t: #C9DED2; --ek-r: #A8CAB7; --ek-f: #204A4A;
+  --fo-k: #7798B4; --fo-b: #F0F4F7; --fo-t: #D9E2EA; --fo-r: #C2D1DD; --fo-f: #344F68;
+  --op-k: #17566D; --op-b: #E5ECEF; --op-t: #BED0D6; --op-r: #97B3BD; --op-f: #12384F;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --tekst: #F5EAD0;
+    --bakgrunn: #10283F;
+    --overskrift: #B0BDC1;
+    --lenke: #96B8B2;
+    --linje: #12384F;
+    --dempet: #CFC6B2;
+    --flate: #12384F;
+    --km-k: #F4B56A; --km-b: #393E41; --km-t: #6B5943; --km-r: #987244; --km-f: #F4D5A7;
+    --be-k: #D2825D; --be-b: #31323E; --be-t: #593E3C; --be-r: #7D493A; --be-f: #E7C0A2;
+    --ek-k: #6CA27A; --ek-b: #183A45; --ek-t: #224F4B; --ek-r: #2C6352; --ek-f: #BECDAE;
+    --fo-k: #96ACBB; --fo-b: #233C54; --fo-t: #39556E; --fo-r: #4E6B85; --fo-f: #CFD1C8;
+    --op-k: #4E7B86; --op-b: #113047; --op-t: #133A51; --op-r: #14445B; --op-f: #B2BEB2;
+  }
+}
+
+* { box-sizing: border-box; }
+
+html { font-size: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bakgrunn);
+  color: var(--tekst);
+  font-family: var(--font-tekst);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+}
+
+.hopp {
+  position: absolute; left: -999px; top: 0;
+  background: var(--bakgrunn); color: var(--lenke); padding: .5rem 1rem;
+  font-family: var(--font-titler);
+}
+.hopp:focus { left: 1rem; z-index: 10; }
+
+.topp, main, footer { max-width: 50rem; margin: 0 auto; padding: 0 1.25rem; }
+
+.topp {
+  border-bottom: 1px solid var(--linje);
+  padding-top: 1.25rem; padding-bottom: .75rem;
+  font-family: var(--font-titler);
+}
+.pakke { margin: 0 0 .4rem; font-size: .95rem; color: var(--dempet); }
+.topp nav { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; }
+.topp nav a {
+  color: var(--lenke); text-decoration: none; font-weight: 600; padding: .15rem 0;
+  border-bottom: 2px solid transparent;
+}
+.topp nav a:hover, .topp nav a:focus-visible { border-bottom-color: var(--lenke); }
+.topp nav a[aria-current="page"] { color: var(--tekst); border-bottom-color: var(--brent-oransje); }
+
+h1, h2, h3, h4 {
+  font-family: var(--font-titler);
+  font-weight: 600;
+  color: var(--overskrift);
+  line-height: 1.25;
+}
+h1 { font-size: 2.1rem; margin: 2rem 0 .75rem; }
+h2 { font-size: 1.5rem; margin: 2.5rem 0 .75rem; }
+h3 { font-size: 1.2rem; margin: 1.75rem 0 .5rem; }
+
+a { color: var(--lenke); text-underline-offset: .15em; }
+a:focus-visible { outline: 3px solid var(--rav); outline-offset: 2px; }
+
+.ingress { font-size: 1.2rem; }
+.meta { font-family: var(--font-titler); color: var(--dempet); font-size: .95rem; }
+
+hr { border: 0; border-top: 1px solid var(--linje); margin: 2.5rem 0; }
+
+code {
+  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  font-size: .88em; background: var(--flate); padding: .05em .3em; border-radius: 3px;
+}
+
+/* tabeller */
+table {
+  border-collapse: collapse; width: 100%; margin: 1.25rem 0;
+  font-family: var(--font-titler); font-size: .95rem; line-height: 1.45;
+  display: block; overflow-x: auto;
+}
+th, td { text-align: left; vertical-align: top; padding: .45rem .6rem; border-bottom: 1px solid var(--linje); }
+th { font-weight: 600; color: var(--overskrift); border-bottom: 2px solid var(--overskrift); }
+
+/* formler */
+.formel { margin: 1rem 0; overflow-x: auto; font-size: 1.15rem; }
+math { font-family: "Source Serif 4", "STIX Two Math", "Cambria Math", serif; }
+
+/* figurer: hvit flate også i mørk modus, fordi figurene er laget for lys bakgrunn */
+.figur { margin: 1.75rem 0; }
+.figur img {
+  display: block; width: 100%; height: auto;
+  background: #FFFFFF; border: 1px solid var(--linje); border-radius: 6px;
+}
+.figur figcaption {
+  font-family: var(--font-titler); font-size: .95rem; line-height: 1.45;
+  margin-top: .5rem; color: var(--tekst);
+}
+.figur figcaption strong { color: var(--overskrift); font-weight: 700; }
+
+/* bokssystemet */
+.boks {
+  margin: 1.5rem 0; border-radius: 6px; overflow: hidden;
+  border: 1px solid var(--r); border-left: 6px solid var(--k); background: var(--b);
+}
+.boks-tittel {
+  background: var(--t); color: var(--f);
+  font-family: var(--font-titler); font-weight: 600; font-size: 1.05rem;
+  padding: .5rem .9rem;
+}
+.boks-innhold { padding: .25rem .9rem .5rem; }
+.boks-innhold > :first-child { margin-top: .5rem; }
+.boks .ikon { margin-right: .25rem; }
+.boks .figur img { border-color: var(--r); }
+.oppgavetype {
+  font-weight: 400; font-size: .9rem; margin-left: .4rem; white-space: nowrap;
+}
+.oppgavetype::before { content: "· "; }
+
+.boks-kompetansemaal { --k: var(--km-k); --b: var(--km-b); --t: var(--km-t); --r: var(--km-r); --f: var(--km-f); }
+.boks-begrep         { --k: var(--be-k); --b: var(--be-b); --t: var(--be-t); --r: var(--be-r); --f: var(--be-f); }
+.boks-eksempel       { --k: var(--ek-k); --b: var(--ek-b); --t: var(--ek-t); --r: var(--ek-r); --f: var(--ek-f); }
+.boks-fordypning     { --k: var(--fo-k); --b: var(--fo-b); --t: var(--fo-t); --r: var(--fo-r); --f: var(--fo-f); }
+.boks-oppgaver       { --k: var(--op-k); --b: var(--op-b); --t: var(--op-t); --r: var(--op-r); --f: var(--op-f); }
+
+/* kort på oversiktssiden */
+.kort { list-style: none; padding: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); }
+.kort li { border: 1px solid var(--linje); border-left: 6px solid var(--havbla); border-radius: 6px; padding: .75rem 1rem; }
+.kort a { font-family: var(--font-titler); font-weight: 600; font-size: 1.15rem; text-decoration: none; }
+.kort a:hover .korttittel { text-decoration: underline; }
+.kort p { margin: .35rem 0 0; font-size: .98rem; }
+
+footer {
+  border-top: 1px solid var(--linje); margin-top: 3rem; padding-top: 1rem; padding-bottom: 2rem;
+  font-family: var(--font-titler); font-size: .9rem; color: var(--dempet);
+}
+
+@media print {
+  .topp nav, .hopp { display: none; }
+  body { font-size: 11pt; }
+  .boks, .figur { break-inside: avoid; }
+  a { color: inherit; text-decoration: none; }
+}
