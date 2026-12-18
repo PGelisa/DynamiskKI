@@ -2,7 +2,7 @@
 
 Ressurser til undervisning laget med kunstig intelligens: animasjoner, interaktive modeller, oppgaver og hele undervisningsopplegg. Sidene publiseres med GitHub Pages. Innholdet er laget av Elisabeth Engum og er lisensiert under CC BY-NC-SA 4.0.
 
-Samlingen startet som en del av et Dekom-utviklingsprosjekt om KI i undervisningen og har levd videre etterpå.
+Samlingen startet som en del av et Dekom-utviklingsprosjekt om KI i undervisningen, et samarbeid mellom Amalie Skram videregående skole og Universitetet i Bergen (2024–2026), og har levd videre etterpå.
 
 ## Oppbygging
 

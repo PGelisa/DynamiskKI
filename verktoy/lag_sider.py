@@ -18,8 +18,8 @@ from ressurser import OMRADER  # noqa: E402
 
 E = html.escape
 
-OM_TEKST = """<p>Dynamisk KI startet som en del av et utviklingsprosjekt om kunstig intelligens i undervisningen, gjennom Dekom (desentralisert ordning for kompetanseutvikling) ved Amalie Skram videregående skole. Målet var å prøve ut hvordan KI kan brukes til å lage animasjoner, infografikk og interaktive ressurser til undervisningen.</p>
-<p>Prosjektet er avsluttet, men arbeidet har jeg tatt med meg videre. Her samler jeg ressursene som er i bruk i læringsaktiviteter. De første ble laget med Google Gemini og Perplexity høsten 2025. De nyere er laget med Claude. Alt er gjennomgått og kvalitetssikret av meg som faglærer.</p>"""
+OM_TEKST = """<p>Dynamisk KI startet som en del av et Dekom-utviklingsprosjekt om kunstig intelligens i undervisningen, et samarbeid mellom Amalie Skram videregående skole og Universitetet i Bergen. Jeg var med i prosjektet fra 2024 til 2026.</p>
+<p>Arbeidet har jeg tatt med meg videre. Her samler jeg ressursene, og flere av dem er i bruk i læringsaktiviteter. De første ble laget med Google Gemini og Perplexity høsten 2025, og de nyere er laget med Claude. KI har vært et verktøy i arbeidet, og jeg har laget og vurdert ressursene som faglærer.</p>"""
 
 
 def side(tittel, innhold, sti_til_rot=""):
