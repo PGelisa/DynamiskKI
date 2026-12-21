@@ -115,7 +115,7 @@ th, td { text-align: left; vertical-align: top; padding: .45rem .6rem; border-bo
 th { font-weight: 600; color: var(--overskrift); border-bottom: 2px solid var(--overskrift); }
 
 /* formler */
-.formel { margin: 1rem 0; overflow-x: auto; font-size: 1.15rem; }
+.formel { margin: 1rem 0; padding: 0.3rem 0; overflow-x: auto; overflow-y: hidden; font-size: 1.15rem; }
 math { font-family: "Source Serif 4", "STIX Two Math", "Cambria Math", serif; }
 
 /* figurer: hvit flate også i mørk modus, fordi figurene er laget for lys bakgrunn */
