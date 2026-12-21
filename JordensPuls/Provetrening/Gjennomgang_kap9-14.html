@@ -90,7 +90,7 @@ footer{max-width:980px;margin:30px auto 40px;padding:0 20px;font-size:.88rem;col
 <tr><td>Tråg og lavtrykk</td><td>5</td><td>57 % full score</td><td><a href="#m2">2</a></td></tr>
 <tr><td>Fronter, analysekart, satellittbilde og skyer</td><td>3, 7, 21 og 22</td><td>43 %, 71 %, 43 % og 14 % full score</td><td><a href="#m3">3</a></td></tr>
 <tr><td>Adiabater, lo og le</td><td>11</td><td>Snitt 2,0 av 3, 29 % full score</td><td><a href="#m4">4</a></td></tr>
-<tr><td>Inversjon og blanding i lufta</td><td>15</td><td>Snitt 2,0 av 3, 14 % full score</td><td><a href="#m5">5</a></td></tr>
+<tr><td>Inversjon og blanding i luften</td><td>15</td><td>Snitt 2,0 av 3, 14 % full score</td><td><a href="#m5">5</a></td></tr>
 <tr><td>Å lese av og regne ut fra grafer</td><td>25 og 27</td><td>57 % full score på begge</td><td><a href="#m6">6</a></td></tr>
 <tr><td>Hvordan et godt svar bygges opp</td><td>11, 15, 19 og 23</td><td>Snitt 2,0 av 3, 2,0 av 3, 2,4 av 4 og 1,9 av 4</td><td><a href="#m7">7</a></td></tr>
 </table>
@@ -101,7 +101,7 @@ footer{max-width:980px;margin:30px auto 40px;padding:0 20px;font-size:.88rem;col
 <section class="mod" id="m1">
 <h2 style="background:var(--hav)">1 Vind rundt høytrykk og lavtrykk</h2>
 <div class="body">
-<div class="stat">På prøven svarte 43 % riktig på hvilken vei lufta går rundt høytrykket i Bergen (oppgave 20). I varselet (oppgave 23) trodde flere at vinden går rett fra høytrykk til lavtrykk, eller at den går mot klokka rundt høytrykket.</div>
+<div class="stat">På prøven svarte 43 % riktig på hvilken vei luften går rundt høytrykket i Bergen (oppgave 20). I varselet (oppgave 23) trodde flere at vinden går rett fra høytrykk til lavtrykk, eller at den går mot klokken rundt høytrykket.</div>
 <div class="row">
 <div class="col">
 <div id="v-knapper">
@@ -133,10 +133,10 @@ footer{max-width:980px;margin:30px auto 40px;padding:0 20px;font-size:.88rem;col
 <h2 style="background:var(--turk);color:var(--mid)">2 Tråg og lavtrykk</h2>
 <div class="body">
 <div class="stat">På prøven valgte 57 % riktig sted for at et lavtrykk utvikler seg ved bakken (oppgave 5). Mange tror at lavtrykket ligger rett under tråget i høyden.</div>
-<p>Figuren viser jetstrømmen i høyden sett ovenfra. Lufta strømmer fra vest mot øst. Under linjen står fire steder ved bakken. <b>Klikk på stedet der et lavtrykk er mest sannsynlig å utvikle seg.</b></p>
+<p>Figuren viser jetstrømmen i høyden sett ovenfra. Luften strømmer fra vest mot øst. Under linjen står fire steder ved bakken. <b>Klikk på stedet der et lavtrykk er mest sannsynlig å utvikle seg.</b></p>
 <svg id="trag" viewBox="0 0 720 330" role="img" aria-label="Jetstrømmen i høyden med et tråg og en rygg. Fire steder A til D ved bakken kan velges."></svg>
 <div id="trag-fb" class="fb"></div>
-<div class="small" style="margin-top:8px">Hint. Tenk på hvor lufta spres utover i høyden og hvor den hoper seg opp.</div>
+<div class="small" style="margin-top:8px">Hint. Tenk på hvor luften spres utover i høyden og hvor den hoper seg opp.</div>
 </div></section>
 
 <!-- ============ 3 FRONTER ============ -->
@@ -196,9 +196,9 @@ footer{max-width:980px;margin:30px auto 40px;padding:0 20px;font-size:.88rem;col
 
 <!-- ============ 5 INVERSJON ============ -->
 <section class="mod" id="m5">
-<h2 style="background:var(--lyng)">5 Inversjon og blanding i lufta</h2>
+<h2 style="background:var(--lyng)">5 Inversjon og blanding i luften</h2>
 <div class="body">
-<div class="stat">I oppgave 15 var snittet 2,0 av 3, og 14 % fikk full score. De fleste hadde inversjon og stabil luft, men få brukte tall fra figuren, og få forklarte hvordan bakken og lufta nær bakken ble avkjølt og varmet.</div>
+<div class="stat">I oppgave 15 var snittet 2,0 av 3, og 14 % fikk full score. De fleste hadde inversjon og stabil luft, men få brukte tall fra figuren, og få forklarte hvordan bakken og luften nær bakken ble avkjølt og varmet.</div>
 <p>Dataene er målingene fra figur B 17. februar 2025. Blindern ligger 94 m over havet og Tryvannshøgda 528 m, altså 434 m høyere. Dra i glidebryteren og se hva som skjer i løpet av døgnet.</p>
 <div class="row">
 <div class="col">
@@ -311,14 +311,14 @@ function arrow(svg,x1,y1,x2,y2,col,w){
   function les(){
     const t=tang(mx-C,my-C);
     const sted=(my>C?"sør":"nord")+" og "+(mx>C?"øst":"vest");
-    $("v-les").innerHTML=`Markøren ligger ${sted} for sentrum. Lufta beveger seg mot <b>${mot(t[0],t[1])}</b>. Vinden kommer altså fra <b>${fra(t[0],t[1])}</b>. Vindstyrken er <b>${tett?"sterk, for isobarene ligger tett":"svak, for isobarene ligger langt fra hverandre"}</b>.`;
+    $("v-les").innerHTML=`Markøren ligger ${sted} for sentrum. Luften beveger seg mot <b>${mot(t[0],t[1])}</b>. Vinden kommer altså fra <b>${fra(t[0],t[1])}</b>. Vindstyrken er <b>${tett?"sterk, for isobarene ligger tett":"svak, for isobarene ligger langt fra hverandre"}</b>.`;
   }
   function tekst(){
     const H=typ==="H";
     const t=[
-     H?"Trykkgradientkraften peker fra høyt mot lavt trykk, altså <b>ut</b> fra høytrykket (oransje piler). Lufta begynner å bevege seg rett utover.":"Trykkgradientkraften peker fra høyt mot lavt trykk, altså <b>inn</b> mot lavtrykket (oransje piler). Lufta begynner å bevege seg rett innover.",
+     H?"Trykkgradientkraften peker fra høyt mot lavt trykk, altså <b>ut</b> fra høytrykket (oransje piler). Luften begynner å bevege seg rett utover.":"Trykkgradientkraften peker fra høyt mot lavt trykk, altså <b>inn</b> mot lavtrykket (oransje piler). Luften begynner å bevege seg rett innover.",
      "På den nordlige halvkulen bøyer corioliskraften all bevegelse mot høyre (grønne piler). Etter hvert som farten øker, blir avbøyningen større, til kreftene er i balanse.",
-     H?"Kreftene er i balanse, og vinden blåser langs isobarene, <b>med klokka</b> rundt høytrykket. Lufta kommer aldri rett ut til lavtrykket. Nær bakken gir friksjon litt vind på tvers av isobarene, ut fra høytrykket.":"Kreftene er i balanse, og vinden blåser langs isobarene, <b>mot klokka</b> rundt lavtrykket. Nær bakken gir friksjon litt vind på tvers av isobarene, inn mot lavtrykket."][steg-1];
+     H?"Kreftene er i balanse, og vinden blåser langs isobarene, <b>med klokken</b> rundt høytrykket. Luften kommer aldri rett ut til lavtrykket. Nær bakken gir friksjon litt vind på tvers av isobarene, ut fra høytrykket.":"Kreftene er i balanse, og vinden blåser langs isobarene, <b>mot klokken</b> rundt lavtrykket. Nær bakken gir friksjon litt vind på tvers av isobarene, inn mot lavtrykket."][steg-1];
     show("v-tekst",t,"info");
   }
   function sett(){
@@ -334,7 +334,7 @@ function arrow(svg,x1,y1,x2,y2,col,w){
    ["Vinden går rett fra høytrykket til lavtrykket, så lavtrykket blir stoppet av vinden.",false,"Vinden går ikke rett fra høytrykk til lavtrykk. Corioliskraften bøyer den, og vinden blåser langs isobarene."],
    ["Vinden blåser langs isobarene rundt høytrykket. Høydestrømmen og frontene ledes rundt høytrykket, i stedet for rett inn over Vestlandet. Det kalles blokkering.",true,"Riktig. Høytrykket blokkerer og leder lavtrykkene og frontene rundt seg."],
    ["Høytrykk er tyngre enn lavtrykk, så lavtrykket kan ikke komme gjennom.",false,"Trykket er ikke en vekt som skyver. Det er trykkforskjellene og corioliskraften som styrer vinden."],
-   ["Lufta synker i høytrykket, så lavtrykket synker også og forsvinner.",false,"Synkende luft i høytrykket gir klarvær, men det forklarer ikke hvorfor lavtrykket ikke kommer fram."]
+   ["Luften synker i høytrykket, så lavtrykket synker også og forsvinner.",false,"Synkende luft i høytrykket gir klarvær, men det forklarer ikke hvorfor lavtrykket ikke kommer fram."]
   ];
   const box=$("v-mc");
   shuffle(mcq).forEach(o=>{const b=document.createElement("button");b.className="opt";b.textContent=o[0];b.onclick=()=>{[...box.children].forEach(c=>c.classList.remove("ok","no"));b.classList.add(o[1]?"ok":"no");show("v-mcfb",o[2],o[1]?"ok":"no");};box.appendChild(b);});
@@ -351,16 +351,16 @@ function arrow(svg,x1,y1,x2,y2,col,w){
   // etiketter
   el("text",{x:180,y:130+55+22,"text-anchor":"middle","font-size":14,"font-weight":"700",fill:"#17566D"},S,"Tråg");
   el("text",{x:540,y:130-55-10,"text-anchor":"middle","font-size":14,"font-weight":"700",fill:"#C65F37"},S,"Rygg");
-  el("text",{x:8,y:20,"font-size":13,fill:"#10283F"},S,"Høyden (jetstrømmen). Lufta strømmer fra vest mot øst.");
+  el("text",{x:8,y:20,"font-size":13,fill:"#10283F"},S,"Høyden (jetstrømmen). Luften strømmer fra vest mot øst.");
   for(let k=0;k<4;k++)arrow(S,20+k*10,40+k*6,70+k*10,40+k*6,"#7798B4",2);
   el("line",{x1:0,y1:250,x2:720,y2:250,stroke:"#10283F","stroke-width":3},S);
   el("text",{x:8,y:245,"font-size":12,fill:"#445a6b"},S,"Bakken");
   const P=[["A",180,"Rett under tråget"],["B",330,"Øst for tråget"],["C",540,"Rett under ryggen"],["D",640,"Øst for ryggen"]];
   const info={
    A:["Nei. Rett under tråget er vindene i høyden jevne, og det er verken tydelig divergens eller konvergens. Mange tror at lavt trykk i høyden alltid gir lavt trykk ved bakken, men det er ikke slik.","no"],
-   B:["Riktig. Øst for tråget akselererer lufta ut av tråget, og strømlinjene spres. Det er <b>divergens i høyden</b>. Lufta under må stige for å fylle på, så trykket ved bakken faller og et lavtrykk kan utvikle seg.","ok"],
+   B:["Riktig. Øst for tråget akselererer luften ut av tråget, og strømlinjene spres. Det er <b>divergens i høyden</b>. Luften under må stige for å fylle på, så trykket ved bakken faller og et lavtrykk kan utvikle seg.","ok"],
    C:["Nei. Rett under ryggen er vindene i høyden jevne. Varm luft i ryggen gir ikke lavtrykk ved bakken.","no"],
-   D:["Nei. Øst for ryggen bremser lufta opp og hoper seg opp. Det er <b>konvergens i høyden</b>. Lufta presses nedover, og et høytrykk kan utvikle seg ved bakken.","no"]
+   D:["Nei. Øst for ryggen bremser luften opp og hoper seg opp. Det er <b>konvergens i høyden</b>. Luften presses nedover, og et høytrykk kan utvikle seg ved bakken.","no"]
   };
   P.forEach(p=>{
     const g=el("g",{tabindex:0,role:"button","aria-label":p[1]+" "+p[2],cursor:"pointer"},S);
@@ -393,8 +393,8 @@ function arrow(svg,x1,y1,x2,y2,col,w){
 (function(){
   const typer=[["varmfront","Varmfront","Varm luft skyver kald luft bort. Varm luft glir oppå den kalde. Jevn og langvarig nedbør og skyer som tykner."],
     ["kaldfront","Kaldfront","Kald luft skyver seg under den varme og løfter den raskt. Byger, og ofte torden, rett ved fronten."],
-    ["okkludert","Okkludert front","Kaldfronten har tatt igjen varmfronten og løftet den varme lufta fra bakken. Lavtrykket er i ferd med å dø ut."],
-    ["stasjonaer","Stasjonær front","Fronten flytter seg ikke. Den varme og den kalde lufta ligger side ved side."]];
+    ["okkludert","Okkludert front","Kaldfronten har tatt igjen varmfronten og løftet den varme luften fra bakken. Lavtrykket er i ferd med å dø ut."],
+    ["stasjonaer","Stasjonær front","Fronten flytter seg ikke. Den varme og den kalde luften ligger side ved side."]];
   const S=$("fr-svg");let rekke=shuffle([0,1,2,3]),i=0;
   function symbol(k){
     S.innerHTML="";const y=45;
@@ -423,7 +423,7 @@ function arrow(svg,x1,y1,x2,y2,col,w){
       b.onclick=()=>{const rett=s[1]===k;[...d.querySelectorAll("button")].forEach(x=>x.classList.remove("ok","no"));b.classList.add(rett?"ok":"no");d.dataset.r=rett?"1":"0";
         const alle=[...A.children],ferdig=alle.filter(x=>x.dataset.r==="1").length;show("ap-fb",ferdig===alle.length?"Alle riktige. Husk at et analysekart <b>ikke</b> er rå målinger, og ikke en prognose, men en beste beskrivelse av nå.":ferdig+" av "+alle.length+" riktige så langt.",ferdig===alle.length?"ok":"info");};d.appendChild(b);});A.appendChild(d);});
   // C skyer
-  const sit=["Varmfronten nærmer seg, og regnet kommer om et halvt døgn.","Varmfronten er over deg, og det regner jevnt i mange timer.","Kaldfronten passerer med kraftige byger og torden.","Kald og stille vintermorgen med inversjon.","Høytrykk en sommerdag, der lufta stiger i bobler."];
+  const sit=["Varmfronten nærmer seg, og regnet kommer om et halvt døgn.","Varmfronten er over deg, og det regner jevnt i mange timer.","Kaldfronten passerer med kraftige byger og torden.","Kald og stille vintermorgen med inversjon.","Høytrykk en sommerdag, der luften stiger i bobler."];
   const sky=[["Cirrus, tynne høye fjærskyer",0],["Nimbostratus, tykt grått skylag",1],["Cumulonimbus, høye tordenskyer",2],["Stratus eller tåke nær bakken",3],["Cumulus humilis, små hvite haugskyer",4]];
   const SK=$("sk");sky.forEach((s,k)=>{const d=document.createElement("div");d.style.margin="6px 0";
     d.innerHTML=`<label>${s[0]}<br></label>`;const sel=document.createElement("select");sel.innerHTML='<option value="">Velg situasjon</option>'+shuffle(sit.map((t,j)=>[t,j])).map(x=>`<option value="${x[1]}">${x[0]}</option>`).join("");sel.dataset.rett=s[1];d.appendChild(sel);SK.appendChild(d);});
@@ -433,7 +433,7 @@ function arrow(svg,x1,y1,x2,y2,col,w){
   const sp=[["Mørke områder på et infrarødt bilde kan være skyfrie områder med høytrykk.",true],["Frontene på analysekartet ligger der det er lange, buede skybånd på bildet.",true],["Bildet og kartet må ha samme tidspunkt for å kunne sammenlignes.",true],["Et lyst område betyr alltid at det regner der.",false],["Høytrykk gir stigende luft som løser opp skyene.",false],["Skyfritt vær betyr at det aldri kommer nedbør de neste dagene.",false]];
   const SA=$("sat");shuffle(sp).forEach(s=>{const l=document.createElement("label");l.className="momkort";l.innerHTML=`<input type="checkbox"> ${s[0]}`;l.dataset.rett=s[1]?"1":"0";SA.appendChild(l);});
   $("sat-sjekk").onclick=()=>{let ok=0;[...SA.children].forEach(l=>{const v=l.querySelector("input").checked,r=l.dataset.rett==="1";l.className="momkort "+(v===r?"rett":"feil");if(v===r)ok++;});
-    show("sat-fb",ok===sp.length?"Alt riktig. I høytrykk synker lufta og varmes, og skyene løses opp. Lyse områder på et infrarødt bilde betyr kalde skytopper, ikke nødvendigvis regn.":ok+" av "+sp.length+" riktige. Rød ramme er feil. I høytrykk <b>synker</b> lufta, og lyse områder er kalde skytopper.",ok===sp.length?"ok":"no");};
+    show("sat-fb",ok===sp.length?"Alt riktig. I høytrykk synker luften og varmes, og skyene løses opp. Lyse områder på et infrarødt bilde betyr kalde skytopper, ikke nødvendigvis regn.":ok+" av "+sp.length+" riktige. Rød ramme er feil. I høytrykk <b>synker</b> luften, og lyse områder er kalde skytopper.",ok===sp.length?"ok":"no");};
 })();
 
 /* ===== 4 LO OG LE ===== */
@@ -463,16 +463,16 @@ function arrow(svg,x1,y1,x2,y2,col,w){
     el("text",{x:60,y:292,"font-size":12,fill:"#445a6b"},S,"Losiden (vest)");
     el("text",{x:370,y:292,"font-size":12,fill:"#445a6b",},S,"Lesiden");
     let ut;
-    if(!sky){ut=`Skybasen ligger over fjelltoppen. Det blir <b>ingen sky og ingen nedbør</b>, og lufta følger tørradiabaten både opp og ned. Temperaturen er den samme nede på begge sider (${komma(T0,1)} °C). Flytt skybasen under toppen for å se lo og le.`;}
+    if(!sky){ut=`Skybasen ligger over fjelltoppen. Det blir <b>ingen sky og ingen nedbør</b>, og luften følger tørradiabaten både opp og ned. Temperaturen er den samme nede på begge sider (${komma(T0,1)} °C). Flytt skybasen under toppen for å se lo og le.`;}
     else{const dT=Tle-T0;
-      ut=`<b>Opp til skybasen</b> (${Zb} m) avkjøles lufta med 1 °C per 100 m: ${komma(T0,1)} − ${komma(Zb/100,0)} = <b>${komma(Tb,1)} °C</b>.<br><b>Fra skybasen til toppen</b> (${Zt-Zb} m) avkjøles den med 0,6 °C per 100 m, fordi kondensasjon frigjør latent varme: ${komma(Tb,1)} − ${komma((Zt-Zb)/100*0.6,2)} = <b>${komma(Ttopp,1)} °C</b>.<br><b>Ned på lesiden</b> (${Zt} m) varmes lufta tørradiabatisk med 1 °C per 100 m, for den er ikke mettet lenger: ${komma(Ttopp,1)} + ${komma(Zt/100,0)} = <b>${komma(Tle,1)} °C</b>.<br>Nede på lesiden er lufta <b>${komma(dT,1)} °C varmere</b> enn nede på losiden. Det er forskjellen mellom 1 og 0,6 °C per 100 m over de ${Zt-Zb} m i skyen (0,4 × ${komma((Zt-Zb)/100,0)}).<br>Lufta er også <b>tørrere</b>, fordi en stor del av vanndampen har falt ut som nedbør på losiden.`;}
+      ut=`<b>Opp til skybasen</b> (${Zb} m) avkjøles luften med 1 °C per 100 m: ${komma(T0,1)} − ${komma(Zb/100,0)} = <b>${komma(Tb,1)} °C</b>.<br><b>Fra skybasen til toppen</b> (${Zt-Zb} m) avkjøles den med 0,6 °C per 100 m, fordi kondensasjon frigjør latent varme: ${komma(Tb,1)} − ${komma((Zt-Zb)/100*0.6,2)} = <b>${komma(Ttopp,1)} °C</b>.<br><b>Ned på lesiden</b> (${Zt} m) varmes luften tørradiabatisk med 1 °C per 100 m, for den er ikke mettet lenger: ${komma(Ttopp,1)} + ${komma(Zt/100,0)} = <b>${komma(Tle,1)} °C</b>.<br>Nede på lesiden er luften <b>${komma(dT,1)} °C varmere</b> enn nede på losiden. Det er forskjellen mellom 1 og 0,6 °C per 100 m over de ${Zt-Zb} m i skyen (0,4 × ${komma((Zt-Zb)/100,0)}).<br>Luften er også <b>tørrere</b>, fordi en stor del av vanndampen har falt ut som nedbør på losiden.`;}
     show("f-ut",ut,"info");
   }
   [t0,zb,zt].forEach(x=>x.addEventListener("input",tegn));tegn();
-  const p=[["Tørradiabaten er 1 °C per 100 m.",true],["Fuktigadiabaten er 1 °C per 100 m.",false],["Latent varme gjør at lufta avkjøles mindre per 100 m når den stiger i en sky.",true],["Lufta følger fuktigadiabaten ned på lesiden, fordi den er mettet.",false],["Miljøgradienten er det samme som fuktigadiabaten.",false],["Lufta på lesiden er tørrere, bl.a. fordi vannet har falt ut som nedbør på losiden.",true]];
+  const p=[["Tørradiabaten er 1 °C per 100 m.",true],["Fuktigadiabaten er 1 °C per 100 m.",false],["Latent varme gjør at luften avkjøles mindre per 100 m når den stiger i en sky.",true],["Luften følger fuktigadiabaten ned på lesiden, fordi den er mettet.",false],["Miljøgradienten er det samme som fuktigadiabaten.",false],["Luften på lesiden er tørrere, bl.a. fordi vannet har falt ut som nedbør på losiden.",true]];
   const AD=$("adi");shuffle(p).forEach(s=>{const l=document.createElement("label");l.className="momkort";l.innerHTML=`<input type="checkbox"> ${s[0]}`;l.dataset.rett=s[1]?"1":"0";AD.appendChild(l);});
   $("adi-sjekk").onclick=()=>{let ok=0;[...AD.children].forEach(l=>{const v=l.querySelector("input").checked,r=l.dataset.rett==="1";l.className="momkort "+(v===r?"rett":"feil");if(v===r)ok++;});
-    show("adi-fb",ok===p.length?"Alt riktig. Fuktigadiabaten er 0,6 °C per 100 m i denne boken, og lufta følger den bare mens den er mettet og stiger.":ok+" av "+p.length+" riktige. Tørradiabaten er 1 °C per 100 m, fuktigadiabaten 0,6 °C per 100 m (latent varme), og miljøgradienten er noe annet, nemlig den faktiske temperaturendringen i lufta rundt.",ok===p.length?"ok":"no");};
+    show("adi-fb",ok===p.length?"Alt riktig. Fuktigadiabaten er 0,6 °C per 100 m i denne boken, og luften følger den bare mens den er mettet og stiger.":ok+" av "+p.length+" riktige. Tørradiabaten er 1 °C per 100 m, fuktigadiabaten 0,6 °C per 100 m (latent varme), og miljøgradienten er noe annet, nemlig den faktiske temperaturendringen i luften rundt.",ok===p.length?"ok":"no");};
 })();
 
 /* ===== 5 INVERSJON ===== */
@@ -511,17 +511,17 @@ function arrow(svg,x1,y1,x2,y2,col,w){
     if(g>0){tydn=`Temperaturen <b>øker</b> med høyden (${komma(g,2)} °C per 100 m). Det er en <b>inversjon</b>.`;kl="inv";}
     else if(g>-1){tydn=`Temperaturen avtar med bare ${komma(-g,2)} °C per 100 m, altså mindre enn tørradiabaten på 1 °C per 100 m. Lagdelingen er <b>stabil</b>, men det er ikke noe lokk.`;kl="stab";}
     else{tydn=`Temperaturen avtar med ${komma(-g,2)} °C per 100 m. Det er <b>ustabilt</b>.`;kl="ust";}
-    const sammenl=pk<tt?`Løftes en luftpakke fra bakken til Tryvannshøgdas høyde, blir den ${komma(pk,1)} °C. Det er <b>kaldere</b> enn lufta rundt (${komma(tt,1)} °C), så den synker tilbake.`:`Løftes en luftpakke fra bakken til Tryvannshøgdas høyde, blir den ${komma(pk,1)} °C. Det er varmere enn lufta rundt, så den fortsetter å stige.`;
+    const sammenl=pk<tt?`Løftes en luftpakke fra bakken til Tryvannshøgdas høyde, blir den ${komma(pk,1)} °C. Det er <b>kaldere</b> enn luften rundt (${komma(tt,1)} °C), så den synker tilbake.`:`Løftes en luftpakke fra bakken til Tryvannshøgdas høyde, blir den ${komma(pk,1)} °C. Det er varmere enn luften rundt, så den fortsetter å stige.`;
     let tillegg="";
-    if(t>=2&&t<=8&&g>0)tillegg="<br>Natt og tidlig morgen. Bakken har emittert langbølget stråling hele natta, og lufta nærmest bakken er avkjølt ved konduksjon. Eksosen blir fanget under det varme laget.";
-    if(t>=10&&t<=16)tillegg="<br>Sola har varmet bakken. Lufta nærmest bakken varmes ved konduksjon og stiger ved konveksjon, og lufta blandes. Forurensningen fordeles i et større luftvolum.";
+    if(t>=2&&t<=8&&g>0)tillegg="<br>Natt og tidlig morgen. Bakken har emittert langbølget stråling hele natten, og luften nærmest bakken er avkjølt ved konduksjon. Eksosen blir fanget under det varme laget.";
+    if(t>=10&&t<=16)tillegg="<br>Solen har varmet bakken. Luften nærmest bakken varmes ved konduksjon og stiger ved konveksjon, og luften blandes. Forurensningen fordeles i et større luftvolum.";
     if(t===9)tillegg="<br>Rundt kl. 09 er temperaturen omtrent lik på begge stasjonene. Inversjonen er på vei bort.";
     show("i-ut",`<b>Kl. ${String(t).padStart(2,"0")} UTC.</b> Blindern ${komma(tb,1)} °C, Tryvannshøgda ${komma(tt,1)} °C. ${tydn}<br>${sammenl}${tillegg}`,"info");
     $("i-tv").textContent=String(t).padStart(2,"0");
   }
   function opp(){const t=+sl.value;tegnProfil(t);tegnSerie(t);}
   sl.addEventListener("input",opp);opp();
-  const steg=["Natta er skyfri og nesten vindstille, og bakken emitterer langbølget stråling.","Bakken blir kald.","Lufta nærmest bakken avkjøles ved konduksjon.","Den kalde og tunge lufta blir liggende i bunnen av dalen.","Temperaturen øker med høyden, lagdelingen blir stabil, og eksosen blir fanget."];
+  const steg=["Natten er skyfri og nesten vindstille, og bakken emitterer langbølget stråling.","Bakken blir kald.","Luften nærmest bakken avkjøles ved konduksjon.","Den kalde og tunge luften blir liggende i bunnen av dalen.","Temperaturen øker med høyden, lagdelingen blir stabil, og eksosen blir fanget."];
   let neste=0;const B=$("inv-steg");
   shuffle(steg.map((t,i)=>[t,i])).forEach(s=>{const b=document.createElement("button");b.className="stegkort";b.textContent=s[0];
     b.onclick=()=>{if(b.classList.contains("done"))return;if(s[1]===neste){b.classList.add("done");neste++;b.textContent=neste+". "+s[0];if(neste===5)show("inv-fb","Riktig rekkefølge. Husk å bruke ordene <b>emitterer</b> og <b>konduksjon</b> i svaret, og å vise til tall fra figuren.","ok");else show("inv-fb","Riktig. Hva kommer så?","info");}
@@ -574,22 +574,22 @@ function arrow(svg,x1,y1,x2,y2,col,w){
 /* ===== 7 SVARBYGGER ===== */
 (function(){
   const T=[
-   {id:"11",tittel:"Oppgave 11, lo og le",oppg:"Bruk figur A og forklar hvorfor det falt mest nedbør vest for de høyeste fjellene og nesten ingenting øst for 9° Ø, og hvorfor lufta blir både varmere og tørrere når den kommer ned på lesiden.",
-    svar:"Lufta blir løftet opp fjellet og avkjøles. Det blir sky og regn på vestsiden. På lesiden blir lufta tørr og varm fordi regnet er borte.",
-    mom:[["Orografisk løft og avkjøling på losiden, med kondensasjon og nedbør",1],["Tørradiabat opp til skybasen, deretter fuktigadiabat",0],["Latent varme gjør at fuktigadiabaten er mindre (0,6 mot 1 °C per 100 m)",0],["Vannet har falt ut som nedbør, så lufta er tørrere",1],["Tørradiabat på vei ned lesiden, 1 °C per 100 m",0],["Tall eller plassering fra figuren (topp rundt 6° Ø, nesten ingenting ved 9° Ø)",0]],
-    forslag:"Eksempel på tillegg. «Lufta stiger først tørradiabatisk, 1 °C per 100 m, til skybasen. Der kondenserer vanndampen, og latent varme frigjøres, så lufta avkjøles bare 0,6 °C per 100 m videre opp. Figur A viser at nedbøren topper rundt 6° Ø. På lesiden synker lufta umettet og varmes med 1 °C per 100 m, så den ender varmere enn den var i samme høyde på losiden. Nedbøren er nesten borte ved 9° Ø.»"},
-   {id:"15",tittel:"Oppgave 15, lokk over byen",oppg:"Forklar hvorfor eksos og røyk blir liggende over Oslo om natta og morgenen 17. februar, og hvorfor lufta ble renere midt på dagen. Få med hvordan bakken og lufta nær bakken blir avkjølt om natta og varmet om dagen, og bruk figur B.",
-    svar:"Om natta er det inversjon i Oslo. Da er lufta stabil, og eksosen blir liggende under lokket. På dagen blir det varmere, og lufta blandes.",
-    mom:[["Inversjon, lest av figur B med tall (varmere på Tryvannshøgda enn på Blindern)",0],["Bakken emitterer langbølget stråling om natta, og lufta nær bakken avkjøles ved konduksjon",0],["Stabil lagdeling, så eksosen ikke stiger (lokk)",1],["Sola varmer bakken om dagen, og lufta varmes ved konduksjon",0],["Konveksjon om dagen og blanding i et større luftvolum",0],["Figuren midt på dagen (kl. 14 kaldere på Tryvannshøgda, inversjonen er brutt)",0]],
-    forslag:"Eksempel på tillegg. «Kl. 04 var det −9 °C på Blindern og −5,5 °C på Tryvannshøgda, så det var en inversjon. Bakken emitterte langbølget stråling under den skyfrie natta og ble kald, og lufta nærmest bakken ble avkjølt ved konduksjon. Utover dagen varmet sola bakken, og lufta nær bakken ble varmet ved konduksjon og steg ved konveksjon. Kl. 14 var det 3 °C på Blindern og omtrent 0 °C på Tryvannshøgda, så inversjonen var brutt, og eksosen ble blandet i et mye større luftvolum.»"},
+   {id:"11",tittel:"Oppgave 11, lo og le",oppg:"Bruk figur A og forklar hvorfor det falt mest nedbør vest for de høyeste fjellene og nesten ingenting øst for 9° Ø, og hvorfor luften blir både varmere og tørrere når den kommer ned på lesiden.",
+    svar:"Luften blir løftet opp fjellet og avkjøles. Det blir sky og regn på vestsiden. På lesiden blir luften tørr og varm fordi regnet er borte.",
+    mom:[["Orografisk løft og avkjøling på losiden, med kondensasjon og nedbør",1],["Tørradiabat opp til skybasen, deretter fuktigadiabat",0],["Latent varme gjør at fuktigadiabaten er mindre (0,6 mot 1 °C per 100 m)",0],["Vannet har falt ut som nedbør, så luften er tørrere",1],["Tørradiabat på vei ned lesiden, 1 °C per 100 m",0],["Tall eller plassering fra figuren (topp rundt 6° Ø, nesten ingenting ved 9° Ø)",0]],
+    forslag:"Eksempel på tillegg. «Luften stiger først tørradiabatisk, 1 °C per 100 m, til skybasen. Der kondenserer vanndampen, og latent varme frigjøres, så luften avkjøles bare 0,6 °C per 100 m videre opp. Figur A viser at nedbøren topper rundt 6° Ø. På lesiden synker luften umettet og varmes med 1 °C per 100 m, så den ender varmere enn den var i samme høyde på losiden. Nedbøren er nesten borte ved 9° Ø.»"},
+   {id:"15",tittel:"Oppgave 15, lokk over byen",oppg:"Forklar hvorfor eksos og røyk blir liggende over Oslo om natten og morgenen 17. februar, og hvorfor luften ble renere midt på dagen. Få med hvordan bakken og luften nær bakken blir avkjølt om natten og varmet om dagen, og bruk figur B.",
+    svar:"Om natten er det inversjon i Oslo. Da er luften stabil, og eksosen blir liggende under lokket. På dagen blir det varmere, og luften blandes.",
+    mom:[["Inversjon, lest av figur B med tall (varmere på Tryvannshøgda enn på Blindern)",0],["Bakken emitterer langbølget stråling om natten, og luften nær bakken avkjøles ved konduksjon",0],["Stabil lagdeling, så eksosen ikke stiger (lokk)",1],["Solen varmer bakken om dagen, og luften varmes ved konduksjon",0],["Konveksjon om dagen og blanding i et større luftvolum",0],["Figuren midt på dagen (kl. 14 kaldere på Tryvannshøgda, inversjonen er brutt)",0]],
+    forslag:"Eksempel på tillegg. «Kl. 04 var det −9 °C på Blindern og −5,5 °C på Tryvannshøgda, så det var en inversjon. Bakken emitterte langbølget stråling under den skyfrie natten og ble kald, og luften nærmest bakken ble avkjølt ved konduksjon. Utover dagen varmet solen bakken, og luften nær bakken ble varmet ved konduksjon og steg ved konveksjon. Kl. 14 var det 3 °C på Blindern og omtrent 0 °C på Tryvannshøgda, så inversjonen var brutt, og eksosen ble blandet i et mye større luftvolum.»"},
    {id:"19",tittel:"Oppgave 19, energitransport",oppg:"Forklar hvorfor det må fraktes energi fra tropene mot polene, og hvordan atmosfæren frakter den. Svaret skal handle om overskudd og underskudd i figur C a), Hadley-cellen og latent varme, og lavtrykk og Rossbybølger på våre breddegrader. Bruk også figur C b).",
     svar:"Tropene får mer sol enn polene, så det blir overskudd ved ekvator. Hadley-cellen frakter varm luft mot polene. Rossbybølger og lavtrykk frakter også varme.",
     mom:[["Overskudd og underskudd i figur C a), med breddegrader (ca. 36° S til 37° N)",0],["Hadley-cellen: luft stiger ved ekvator og synker ved 30°",0],["Latent varme: fordamping nær havet og frigjøring når dampen kondenserer",0],["Lavtrykk og Rossbybølger på midlere breddegrader tar over",1],["Lavtrykkene frakter varm luft nordover og kald luft sørover",0],["Figur C b): atmosfæren frakter mest, størst ved ca. 37° N, havet bidrar mest i tropene",0]],
-    forslag:"Eksempel på tillegg. «Figur C a) viser overskudd mellom omtrent 36° S og 37° N og underskudd mot polene. I Hadley-cellen stiger varm og fuktig luft ved ekvator. Vanndampen kondenserer, latent varme frigjøres, og lufta strømmer mot polene i høyden og synker ved 30°. På midlere breddegrader frakter lavtrykkene varm luft nordover foran kaldfronten og kald luft sørover bak. Figur C b) viser at transporten er størst rundt 37° N, og at atmosfæren frakter mer enn havet nord for omtrent 10–12° N, mens havet betyr mest i tropene.»"},
+    forslag:"Eksempel på tillegg. «Figur C a) viser overskudd mellom omtrent 36° S og 37° N og underskudd mot polene. I Hadley-cellen stiger varm og fuktig luft ved ekvator. Vanndampen kondenserer, latent varme frigjøres, og luften strømmer mot polene i høyden og synker ved 30°. På midlere breddegrader frakter lavtrykkene varm luft nordover foran kaldfronten og kald luft sørover bak. Figur C b) viser at transporten er størst rundt 37° N, og at atmosfæren frakter mer enn havet nord for omtrent 10–12° N, mens havet betyr mest i tropene.»"},
    {id:"23",tittel:"Oppgave 23, værvarsel for Bergen",oppg:"Lag et værvarsel for Bergen for tirsdag 24. november kl. 12 UTC. Varselet skal si noe om temperatur, skydekke, nedbør og vind. Begrunn varselet med figur D1–D4, og forklar hvorfor lavtrykket ved De britiske øyer ikke kommer fram til Bergen.",
     svar:"Det er høytrykk ved Bergen, så det blir fint og tørt vær. Det blir lite vind. Lavtrykket kommer ikke fordi høytrykket går mot lavtrykket.",
-    mom:[["Varsler alle fire elementene (temperatur, skydekke, nedbør og vind)",0],["Vindretningen med klokka rundt høytrykket, og vindstyrke ut fra avstanden mellom isobarene",0],["Synkende luft i høytrykket gir få skyer, og satellittbildet (D3) brukes",0],["Kalde, klare netter og fare for tåke eller lave skyer",0],["Blokkering holder lavtrykk og fronter igjen",0],["Vurderer hvor sikker prognosen er",0]],
-    forslag:"Eksempel på tillegg. «Bergen ligger sør og vest for høytrykkssenteret, og vinden går med klokka, så den blir svak fra øst eller sørøst, for isobarene ligger langt fra hverandre. I høytrykket synker lufta og varmes, og satellittbildet viser skyfritt over Vestlandet. Netter blir kalde og klare, med fare for tåke. Høytrykket blokkerer, så frontene ved De britiske øyer ledes rundt det. Prognosen er sikrest for høytrykket og mer usikker for tåken.»"}
+    mom:[["Varsler alle fire elementene (temperatur, skydekke, nedbør og vind)",0],["Vindretningen med klokken rundt høytrykket, og vindstyrke ut fra avstanden mellom isobarene",0],["Synkende luft i høytrykket gir få skyer, og satellittbildet (D3) brukes",0],["Kalde, klare netter og fare for tåke eller lave skyer",0],["Blokkering holder lavtrykk og fronter igjen",0],["Vurderer hvor sikker prognosen er",0]],
+    forslag:"Eksempel på tillegg. «Bergen ligger sør og vest for høytrykkssenteret, og vinden går med klokken, så den blir svak fra øst eller sørøst, for isobarene ligger langt fra hverandre. I høytrykket synker luften og varmes, og satellittbildet viser skyfritt over Vestlandet. Netter blir kalde og klare, med fare for tåke. Høytrykket blokkerer, så frontene ved De britiske øyer ledes rundt det. Prognosen er sikrest for høytrykket og mer usikker for tåken.»"}
   ];
   let cur=0;
   const tabs=$("sb-tabs");T.forEach((t,i)=>{const b=document.createElement("button");b.textContent="Oppgave "+t.id;b.onclick=()=>vis(i);tabs.appendChild(b);});

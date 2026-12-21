@@ -216,12 +216,12 @@ html{scroll-behavior:smooth}
 <section class="frame" id="slik" aria-labelledby="slikH">
   <div class="frame-head">
     <h2 id="slikH">Slik jobber du med ressursen</h2>
-    <p class="frame-meta"><span>Arbeid i par, én skjerm</span><span>Ca. 2 × 45 minutter</span><span>Ha loggboka klar</span></p>
+    <p class="frame-meta"><span>Arbeid i par, én skjerm</span><span>Ca. 2 × 45 minutter</span><span>Ha loggboken klar</span></p>
   </div>
   <div class="frame-grid">
     <div>
       <h3>Målet ditt</h3>
-      <p>Når du er ferdig, skal du kunne forklare hele veien fra observasjoner til værvarsel, og bruke værkart og vertikalprofiler til å si noe om været framover. Det er dette du trenger i værvarslingsuka.</p>
+      <p>Når du er ferdig, skal du kunne forklare hele veien fra observasjoner til værvarsel, og bruke værkart og vertikalprofiler til å si noe om været framover. Det er dette du trenger i værvarslingsuken.</p>
       <h3>Fremgangsmåte</h3>
       <ol class="recipe">
         <li><span><b>Før du starter (3 min).</b> Skriv i loggen: Hvordan tror du værvarselet på Yr blir laget? Du skal sammenligne med dette til slutt.</span></li>
@@ -667,7 +667,7 @@ html{scroll-behavior:smooth}
 </section>
 </main>
 
-<footer><div class="wrap">Innholdet bygger på kapittel 14 «Værvarsling» i læreboka Jordens puls (Geofag 2, REA3043) av Elisabeth Engum. Modellene på siden er forenklede undervisningsmodeller: Lorenz-modellen, et skjematisk trykkfelt og et konstruert terrengsnitt. De viser prinsippene, ikke ekte værdata.</div></footer>
+<footer><div class="wrap">Innholdet bygger på kapittel 14 «Værvarsling» i læreboken Jordens puls (Geofag 2, REA3043) av Elisabeth Engum. Modellene på siden er forenklede undervisningsmodeller: Lorenz-modellen, et skjematisk trykkfelt og et konstruert terrengsnitt. De viser prinsippene, ikke ekte værdata.</div></footer>
 
 <script>
 (function(){
@@ -694,7 +694,7 @@ const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const INSTR=[
  {name:'Automatisk værstasjon',short:'Stasjon',lo:0,hi:0.25,ground:'land',measures:'Lufttrykk, temperatur, luftfuktighet, vindretning og vindhastighet, nedbørmengde og snødybde.',note:'Tett nett av målinger ved bakken over land, men få over havet og i polare strøk. Bare godkjente stasjoner er kvalitetssikret nok til å brukes direkte, men Yr bruker også private stasjoner til å forbedre temperaturvarslene.'},
  {name:'Visuelle observasjoner',short:'Observatør',lo:0,hi:12,look:true,ground:'land',measures:'Sikt, skymengde, skyhøyde, skytype, nedbørform og nedbørintensitet.',note:'Observatøren vurderer selv det som er vanskelig å måle med instrumenter. Øyet «ser» skyer helt opp mot toppen av troposfæren.'},
- {name:'Radiosonde',short:'Sonde',lo:0,hi:30,ground:'land',measures:'Temperatur, fuktighet og lufttrykk fra bakken og oppover. Vinden beregnes fra hvordan værballongen driver.',note:'I Norge sendes radiosonder opp til faste tider fra Sola, Ørlandet, Bodø, Jan Mayen og Bjørnøya. Ballongen sprekker vanligvis rundt 30 km høyde.'},
+ {name:'Radiosonde',short:'Sonde',lo:0,hi:30,ground:'land',measures:'Temperatur, fuktighet og lufttrykk fra bakken og oppover. Vinden beregnes fra hvordan værballongen driver.',note:'I Norge sendes radiosonder opp til faste tider fra Solen, Ørlandet, Bodø, Jan Mayen og Bjørnøya. Ballongen sprekker vanligvis rundt 30 km høyde.'},
  {name:'Værradar',short:'Radar',lo:0,hi:10,ground:'land',measures:'Hvor det er nedbør, hvor kraftig den er og hvor raskt nedbørområdene beveger seg.',note:'Radardata er grunnlaget for nowcasting, nedbørvarselet for de neste 90 minuttene på Yr.'},
  {name:'Målinger fra fly',short:'Fly',lo:0,hi:12,focus:[9,12],ground:'land',measures:'Temperatur og vind i marsjhøyde, og vertikale profiler under avgang og landing.',note:'Rutefly gir mange målinger der det ellers er lite data, særlig over havet i 9–12 km høyde.'},
  {name:'Bøyer og skip',short:'Bøye',lo:0,hi:0.25,ground:'sea',measures:'Lufttrykk, temperatur og vind ved havoverflaten.',note:'Noen bøyer driver med strømmen, andre er forankret. De fyller hull over havet, men det er fortsatt få data fra polare strøk.'},
@@ -1105,7 +1105,7 @@ const G={syn:[],ship:[],buoy:[],sonde:[],air:[]};
  [[-38,15],[-38,4],[-35,-8],[-23,0],[-23,12],[-23,21],[-10,-10],[-10,-6],[-10,0],[0,0],[0,-6],[8,-6],[-38,8],[-35,-14],[-35,-19]].forEach(p=>G.buoy.push([p[0],p[1],1]));
  [55,67,80.5,90,95].forEach(lo=>[-16,-12,-8,-5,-1.5,0,1.5,4,8,12].forEach(la=>{if(!isLand(lo,la))G.buoy.push([lo,la,1]);}));
  g=0;let nc=0;while(nc<80&&g<60000){g++;const lo=r()*360-180,la=r()*60+20;if(isLand(lo,la))continue;const reg=(lo>-80&&lo<-60)||(lo>-130&&lo<-115)||(lo>-15&&lo<15&&la>40)||(lo>125&&lo<145);if(!reg)continue;if(isLand(lo+2,la)||isLand(lo-2,la)||isLand(lo,la+2)||isLand(lo,la-2)){G.buoy.push([lo,la,1]);nc++;}}
- const NOR=[['Sola',5.6,58.9],['Ørland',9.6,63.7],['Bodø',14.4,67.3],['Jan Mayen',-8.7,70.9],['Bjørnøya',19.0,74.5]];
+ const NOR=[['Solen',5.6,58.9],['Ørland',9.6,63.7],['Bodø',14.4,67.3],['Jan Mayen',-8.7,70.9],['Bjørnøya',19.0,74.5]];
  const ISL=[[-28,38.7],[-64.7,32.3],[-157.9,21.3],[-149.6,-17.6],[-14.4,-7.9],[-5.7,-16],[70.2,-49.3],[-21.9,64],[-6.8,62],[15.5,78.2],[37.9,-46.9],[-9.9,-40.3],[72.4,-7.3],[144.8,13.5],[166.6,19.3],[-177.4,28.2],[-109.4,-27.1],[-57.9,-51.7],[55.5,-21],[-15.4,28],[-23.5,15],[-25.6,37.7],[-17,32.6],[171.4,7.1],[-171.7,-13.8],[178.4,-18.1],[159,-31.5],[167.9,-29],[-176.5,-44],[-162.9,-20],[110.5,-66.3],[39.6,-69],[-56.6,-63.4],[166.7,-77.8],[-26.7,-75.5],[77.9,-67.6],[140,-66.7],[-0.9,-70.7]];
  const sp=[];const bk=new Map();const key=(a,b)=>a+','+b;
  const add=(lo,la,name)=>{const p=[lo,la,name||null];sp.push(p);const k=key(Math.floor(lo/10),Math.floor(la/10));if(!bk.has(k))bk.set(k,[]);bk.get(k).push(p);};
@@ -1221,7 +1221,7 @@ function drawProf(){const o={};prIds.forEach((id,i)=>o[prKeys[i]]=+$(id).value);
  const lowFog=R.lcl!==null&&R.lcl<0.06;const layerCloud=R.env.some(e=>e.T-e.Td<1&&e.z>0.1);
  let t,why;
  if(R.cape<50){t=lowFog?'Tåke eller svært lavt skydekke, stabil luft':layerCloud?'Stabil atmosfære med lagdelte skyer':'Stabil atmosfære, lite skyer';
-  why=lowFog?'Luften ved bakken er mettet, og luften over er stabil. Uten løft og blanding blir tåka liggende.':'En luftpakke som løftes blir kaldere enn omgivelsene og synker tilbake. Det blir lite eller ingen konveksjon, og liten sannsynlighet for byger.';}
+  why=lowFog?'Luften ved bakken er mettet, og luften over er stabil. Uten løft og blanding blir tåken liggende.':'En luftpakke som løftes blir kaldere enn omgivelsene og synker tilbake. Det blir lite eller ingen konveksjon, og liten sannsynlighet for byger.';}
  else if(R.cape<500){t='Svakt ustabilt: skurer og byger mulig';why='Over skybasen er luftpakken litt varmere enn omgivelsene, så den kan stige noen kilometer. Typisk for kald luft som strømmer over varmere hav.';}
  else if(R.cape<1500){t='Ustabilt: kraftige byger, mulig torden';why='Luftpakken får mye oppdrift og stiger høyt. Det kan danne seg store bygeskyer (cumulonimbus).';}
  else{t='Svært ustabilt: fare for kraftig tordenvær';why='Stor oppdrift gir kraftige oppstrømmer og høye skytopper. Med vindskjær i tillegg kan det dannes superceller.';}
