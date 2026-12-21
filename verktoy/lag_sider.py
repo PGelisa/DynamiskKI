@@ -52,8 +52,9 @@ def finn_ressurser():
     """Leser alle HTML-filer og gir {område: {gruppe: [ressurs, ...]}} og lista over usorterte."""
     kjente = {o["id"] for o in OMRADER}
     sortert, usortert = {}, []
-    # Bare mappene øverst i repoet hoppes over, ikke undermapper med samme navn (som JordensPuls/verktoy/)
-    filer = [p for p in ROT.rglob("*.html") if p.relative_to(ROT).parts[0] not in IKKE_LES]
+    # Mapper med disse navnene hoppes over, uansett hvor de ligger. Legg derfor ikke ressurser i en mappe som
+    # heter verktoy eller felles (bruk for eksempel data/).
+    filer = [p for p in ROT.rglob("*.html") if not (set(p.relative_to(ROT).parts) & IKKE_LES)]
     for p in sorted(filer):
         tekst = p.read_text(encoding="utf-8", errors="ignore")
         m = meta(tekst)

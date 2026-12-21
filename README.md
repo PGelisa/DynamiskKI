@@ -30,7 +30,7 @@ Forsiden og områdesidene lages automatisk. Når en HTML-fil kommer inn på `mai
    <meta name="description" content="Én setning om hva ressursen er.">
    ```
 
-2. Last opp filen til riktig mappe, for eksempel rett i nettleseren på github.com («Add file» → «Upload files»).
+2. Last opp filen til riktig mappe, for eksempel rett i nettleseren på github.com («Add file» → «Upload files»). Ikke bruk mapper som heter `verktoy` eller `felles`, for de hoppes over. Verktøy for elevene kan ligge i `JordensPuls/data/`.
 
 Områdene er `geofag2`, `opplegg`, `geografi`, `sosialpedagogikk` og `undervisningsopplegg`. Gruppene i hvert område står i `verktoy/ressurser.py`. Skriver du en ny gruppe, kommer den til slutt i området.
 
