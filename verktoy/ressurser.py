@@ -8,7 +8,7 @@ linjer i <head> (se README):
     <meta name="description" content="Én setning om hva ressursen er.">
 
 Her står bare områdene (knappene på forsiden) og rekkefølgen på gruppene i hvert område.
-Grupper som ikke står i lista, kommer til slutt, i alfabetisk rekkefølge.
+Grupper som ikke står i listen, kommer til slutt, i alfabetisk rekkefølge.
 Filer som ikke er HTML (for eksempel SVG), legges inn i EKSTRA.
 """
 
@@ -17,7 +17,7 @@ OMRADER = [
         "id": 'geofag2',
         "ikon": '🌍',
         "tittel": 'Geofag 2',
-        "ingress": 'Interaktive modeller, oppgaver og prøvetrening til læreboka Jordens puls.',
+        "ingress": 'Interaktive modeller, oppgaver og prøvetrening til læreboken Jordens puls.',
         "grupper": ['Prøvetrening og repetisjon', 'Stråling, temperatur og ozon', 'Fuktighet, skyer og nedbør', 'Vind og sirkulasjon', 'Værsystemer og værvarsling', 'Havet', 'Klima'],
     },
     {

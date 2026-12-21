@@ -49,7 +49,7 @@ def meta(tekst):
 
 
 def finn_ressurser():
-    """Leser alle HTML-filer og gir {område: {gruppe: [ressurs, ...]}} og lista over usorterte."""
+    """Leser alle HTML-filer og gir {område: {gruppe: [ressurs, ...]}} og listen over usorterte."""
     kjente = {o["id"] for o in OMRADER}
     sortert, usortert = {}, []
     # Mapper med disse navnene hoppes over, uansett hvor de ligger. Legg derfor ikke ressurser i en mappe som

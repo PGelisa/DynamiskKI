@@ -47,7 +47,7 @@ En ressurs kan stå i flere områder. Skill da med semikolon i begge linjene, i 
 
 En HTML-fil uten `dki-omrade` vises under «Nytt, ikke sortert ennå» på forsiden, så du ser at den mangler plass. For et helt opplegg i en egen mappe er det bare `index.html` som skal ha linjene. Undersidene får `dki-skjul`.
 
-Filer som ikke er HTML (for eksempel `karbonkretslop.svg`), legges inn i lista `EKSTRA` i `verktoy/ressurser.py`.
+Filer som ikke er HTML (for eksempel `karbonkretslop.svg`), legges inn i listen `EKSTRA` i `verktoy/ressurser.py`.
 
 For å fjerne en ressurs sletter du filen, eller du gir den `dki-skjul`.
 
